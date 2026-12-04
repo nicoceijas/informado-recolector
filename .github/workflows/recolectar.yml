@@ -1,0 +1,79 @@
+name: Recolectar (sombra)
+
+# Recolector en sombra (aprobado por Nico el 4/12). Lo lanza «Recolectar» de Informado al empezar cada
+# recolección (clave INFORMADO_AVISOS), así las dos capturas arrancan en el mismo minuto. Usa la
+# configuración de Informado (para comparar igual contra igual), guarda sus notas acá y después compara
+# nota por nota con lo que guardó Informado (comparar_sombra.py → verificacion/recolector.json).
+# Todavía no lo usa nadie: procesamiento sigue leyendo las notas de Informado.
+# Cuando se haga el cambio, este workflow pasa a tener su propio reloj (entorno «reloj», 120 min).
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  recolectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Traer la configuración de Informado
+        uses: actions/checkout@v4
+        with:
+          repository: nicoceijas/informado
+          path: informado
+          fetch-depth: 1
+          sparse-checkout: config
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pytest
+      - name: Pruebas
+        run: python -m pytest -q tests
+      - name: Recolectar
+        env:
+          RECOLECTOR_CONFIG: informado/config
+        run: python -m recolector.recolectar
+      - name: Guardar datos
+        run: |
+          git config user.name "informado-bot"
+          git config user.email "informado-bot@users.noreply.github.com"
+          git add datos/
+          git commit -q -m "Sombra: recolección $(date -u +%Y-%m-%dT%H:%MZ)" || echo "sin cambios"
+          guardado=no
+          for i in 1 2 3; do
+            if git pull -q --rebase -X theirs && git push -q; then guardado=si; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep 5
+          done
+          if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los datos"; exit 1; fi
+      - name: Comparar con la recolección de Informado
+        run: |
+          # Espera, hasta 15 minutos, a que Informado guarde la recolección que empezó al mismo tiempo.
+          for i in $(seq 1 30); do
+            rm -rf /tmp/inf
+            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nicoceijas/informado /tmp/inf
+            git -C /tmp/inf sparse-checkout set --no-cone datos/notas datos/ultima_recoleccion.json
+            set +e
+            python comparar_sombra.py /tmp/inf --salida verificacion/recolector.json
+            codigo=$?
+            set -e
+            if [ "$codigo" != 3 ]; then exit "$codigo"; fi
+            sleep 30
+          done
+          echo "::warning::Informado no guardó una recolección de la misma vuelta en 15 minutos: no hay con qué comparar."
+      - name: Guardar el resultado
+        if: always()
+        run: |
+          [ -f verificacion/recolector.json ] || exit 0
+          git add verificacion/recolector.json
+          git commit -q -m "Sombra del recolector: $(python3 -c 'import json;d=json.load(open("verificacion/recolector.json"));print(d["estado"], d["informado_inicio"])')" || exit 0
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
