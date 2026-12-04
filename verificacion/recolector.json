@@ -1,23 +1,26 @@
 {
- "verificado": "2026-12-04T18:54:33+00:00",
- "informado_inicio": "2026-12-04T18:51:20+00:00",
- "sombra_inicio": "2026-12-04T18:53:29+00:00",
- "diferencia_segundos": 129,
+ "verificado": "2026-12-04T21:00:09+00:00",
+ "informado_inicio": "2026-12-04T20:58:21+00:00",
+ "sombra_inicio": "2026-12-04T20:58:30+00:00",
+ "diferencia_segundos": 9,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 16762,
-  "sombra": 16763,
-  "comunes": 16762,
+  "informado": 16924,
+  "sombra": 16924,
+  "comunes": 16924,
   "solo_informado": 0,
-  "solo_sombra": 1,
-  "comunes_con_diferencias": 7,
-  "afectadas_pct": 0.05
+  "solo_sombra": 0,
+  "comunes_con_diferencias": 44,
+  "afectadas_pct": 0.26
  },
  "campos_distintos": {
-  "fuentes": 5,
+  "home_top10_corridas": 36,
+  "fuentes": 6,
   "home_mejor_pos": 2,
-  "bajada": 2,
-  "titulo_de": 2
+  "fecha": 1,
+  "titulos_anteriores": 1,
+  "bajada": 1,
+  "titulo_de": 1
  },
  "errores_de_fuentes": {
   "informado": 0,
@@ -25,61 +28,216 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1606,
-   "sombra": 1606
+   "informado": 1615,
+   "sombra": 1615
   },
   "clarin": {
-   "informado": 2458,
-   "sombra": 2458
+   "informado": 2482,
+   "sombra": 2482
   },
   "cronista": {
-   "informado": 1432,
-   "sombra": 1432
+   "informado": 1444,
+   "sombra": 1444
   },
   "infobae": {
-   "informado": 2098,
-   "sombra": 2098
+   "informado": 2112,
+   "sombra": 2112
   },
   "lanacion": {
-   "informado": 3200,
-   "sombra": 3200
+   "informado": 3236,
+   "sombra": 3236
   },
   "ole": {
-   "informado": 1644,
-   "sombra": 1645,
-   "solo_sombra": 1
+   "informado": 1665,
+   "sombra": 1665
   },
   "pagina12": {
-   "informado": 1752,
-   "sombra": 1752
+   "informado": 1766,
+   "sombra": 1766
   },
   "perfil": {
-   "informado": 1938,
-   "sombra": 1938
+   "informado": 1959,
+   "sombra": 1959
   },
   "popular": {
-   "informado": 634,
-   "sombra": 634
+   "informado": 645,
+   "sombra": 645
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-04",
-   "id": "7197a85afcd4",
-   "titulo": "Video: la intimidad de la preparación de River para la semifinal ante Independiente"
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
-   "dia": "2026-12-04",
-   "id": "1b5fc2f72a8d",
-   "diario": "lanacion",
-   "titulo": "La otra deserción: la vacunación cae tras las primeras dosis y un 25% de los chicos llega a los cinc",
+   "dia": "2026-12-02",
+   "id": "6fb8b7ecb5ab",
+   "diario": "ambito",
+   "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
-    "home_mejor_pos": {
-     "informado": null,
-     "sombra": 30
+    "home_top10_corridas": {
+     "informado": 33,
+     "sombra": 32
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "0586914cf948",
+   "diario": "ambito",
+   "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 20,
+     "sombra": 19
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "0aea191217bc",
+   "diario": "ambito",
+   "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 20,
+     "sombra": 19
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "49f2568da4a5",
+   "diario": "ambito",
+   "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 26,
+     "sombra": 25
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "5cfdeeed1e1d",
+   "diario": "ambito",
+   "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 20,
+     "sombra": 19
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "66cdf20cb756",
+   "diario": "ambito",
+   "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 27,
+     "sombra": 26
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "b38d4ce4b23a",
+   "diario": "pagina12",
+   "titulo": "Repudio generalizado al video de Milei golpeando periodistas",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 20,
+     "sombra": 19
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "c179308b9ec4",
+   "diario": "ambito",
+   "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 20,
+     "sombra": 19
+    }
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "id": "012f20921d7b",
+   "diario": "pagina12",
+   "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el viernes 4 de diciembre de 2026",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 13,
+     "sombra": 12
+    }
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "id": "08007fea37aa",
+   "diario": "popular",
+   "titulo": "Piden investigar a los jóvenes libertarios que recrearon un secuestro en un video",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 7,
+     "sombra": 6
+    }
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "id": "0c38a2dd0e8b",
+   "diario": "lanacion",
+   "titulo": "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus famil",
+   "campos": {
+    "fecha": {
+     "informado": "2026-12-04T18:53:26+00:00",
+     "sombra": "2026-12-04T20:29:17+00:00"
+    },
+    "fuentes": {
+     "informado": [
+      "lanacion/rss:economia",
+      "lanacion/sitemap:sitemap",
+      "lanacion/rss:ultimo"
+     ],
+     "sombra": [
+      "lanacion/rss:ultimo",
+      "lanacion/rss:economia",
+      "lanacion/sitemap:sitemap"
+     ]
+    },
+    "titulos_anteriores": {
+     "informado": [
+      "Maneja 7000 hectáreas: les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias"
+     ],
+     "sombra": null
+    }
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "id": "1aa9b657bb29",
+   "diario": "pagina12",
+   "titulo": "Cuba: Miguel Díaz Canel denunció la violación del espacio aéreo de la isla",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 3,
+     "sombra": 2
+    }
+   }
+  },
+  {
+   "dia": "2026-12-04",
+   "id": "1df6fcc32f19",
+   "diario": "popular",
+   "titulo": "Cumbre del Mercosur: Milei evitó saludar a Lula y cuestionó las reglas del bloque",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 5,
+     "sombra": 4
     }
    }
   },
@@ -97,108 +255,21 @@
      ],
      "sombra": [
       "ole/rss:ultimo",
-      "ole/sitemap:sitemap"
-     ]
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "4586788021d2",
-   "diario": "ole",
-   "titulo": "Matías Tapia, hijo del Chiqui, fue reconocido como dirigente destacado del fútbol argentino",
-   "campos": {
-    "bajada": {
-     "informado": "El presidente de Barracas Central recibió un galardón por su rol como directivo en la ceremonia de los Premios Alumni.",
-     "sombra": ""
-    },
-    "fuentes": {
-     "informado": [
       "ole/sitemap:sitemap",
       "ole/rss:futbol_primera"
-     ],
-     "sombra": [
-      "ole/sitemap:sitemap"
-     ]
-    },
-    "titulo_de": {
-     "informado": "rss",
-     "sombra": "sitemap"
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "56b28b12c8d9",
-   "diario": "ole",
-   "titulo": "Un paso adelante y otro atrás: el complejo presente de Fausto Vera en River",
-   "campos": {
-    "bajada": {
-     "informado": "El volante de River volvió a entrenarse a la par del grupo, pero podría no volver a jugar con la camiseta del Millonario.",
-     "sombra": ""
-    },
-    "fuentes": {
-     "informado": [
-      "ole/rss:futbol_primera",
-      "ole/sitemap:sitemap"
-     ],
-     "sombra": [
-      "ole/sitemap:sitemap"
-     ]
-    },
-    "titulo_de": {
-     "informado": "rss",
-     "sombra": "sitemap"
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "5916149b486a",
-   "diario": "ole",
-   "titulo": "Patanian y la chance de que River juegue la final ante Boca: \"Ganarla y arruinarle bastante el año\"",
-   "campos": {
-    "fuentes": {
-     "informado": [
-      "ole/rss:ultimo",
-      "ole/rss:futbol_primera",
-      "ole/sitemap:sitemap"
-     ],
-     "sombra": [
-      "ole/rss:ultimo",
-      "ole/sitemap:sitemap"
      ]
     }
    }
   },
   {
    "dia": "2026-12-04",
-   "id": "5e3d166e9291",
-   "diario": "lanacion",
-   "titulo": "Google le pone fecha de vencimiento al “candadito” actual de internet para migrar migrar al mundo po",
+   "id": "36891120194f",
+   "diario": "popular",
+   "titulo": "Lula apuntó contra los pedidos de flexibilización de Argentina, Uruguay y Bolivia",
    "campos": {
-    "fuentes": {
-     "informado": [
-      "lanacion/rss:economia",
-      "lanacion/sitemap:sitemap"
-     ],
-     "sombra": [
-      "lanacion/rss:ultimo",
-      "lanacion/rss:economia",
-      "lanacion/sitemap:sitemap"
-     ]
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "a52614237c6c",
-   "diario": "lanacion",
-   "titulo": "Presbicia: los nuevos tratamientos que permiten reducir la dependencia de los anteojos después de lo",
-   "campos": {
-    "home_mejor_pos": {
-     "informado": 30,
-     "sombra": 31
+    "home_top10_corridas": {
+     "informado": 3,
+     "sombra": 2
     }
    }
   }
