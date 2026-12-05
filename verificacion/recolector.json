@@ -1,22 +1,22 @@
 {
- "verificado": "2026-12-04T23:00:23+00:00",
- "informado_inicio": "2026-12-04T22:58:41+00:00",
- "sombra_inicio": "2026-12-04T22:58:51+00:00",
- "diferencia_segundos": 10,
+ "verificado": "2026-12-05T01:00:48+00:00",
+ "informado_inicio": "2026-12-05T00:58:53+00:00",
+ "sombra_inicio": "2026-12-05T00:59:10+00:00",
+ "diferencia_segundos": 17,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 17060,
-  "sombra": 17060,
-  "comunes": 17060,
+  "informado": 17150,
+  "sombra": 17151,
+  "comunes": 17150,
   "solo_informado": 0,
-  "solo_sombra": 0,
-  "comunes_con_diferencias": 44,
-  "afectadas_pct": 0.26
+  "solo_sombra": 1,
+  "comunes_con_diferencias": 46,
+  "afectadas_pct": 0.27
  },
  "campos_distintos": {
   "home_top10_corridas": 36,
   "fuentes": 6,
-  "home_mejor_pos": 2,
+  "home_mejor_pos": 4,
   "fecha": 1,
   "titulos_anteriores": 1,
   "bajada": 1,
@@ -28,44 +28,51 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1628,
-   "sombra": 1628
+   "informado": 1640,
+   "sombra": 1640
   },
   "clarin": {
-   "informado": 2500,
-   "sombra": 2500
+   "informado": 2505,
+   "sombra": 2506,
+   "solo_sombra": 1
   },
   "cronista": {
-   "informado": 1451,
-   "sombra": 1451
+   "informado": 1455,
+   "sombra": 1455
   },
   "infobae": {
-   "informado": 2123,
-   "sombra": 2123
+   "informado": 2135,
+   "sombra": 2135
   },
   "lanacion": {
-   "informado": 3260,
-   "sombra": 3260
+   "informado": 3269,
+   "sombra": 3269
   },
   "ole": {
-   "informado": 1687,
-   "sombra": 1687
+   "informado": 1706,
+   "sombra": 1706
   },
   "pagina12": {
-   "informado": 1788,
-   "sombra": 1788
+   "informado": 1808,
+   "sombra": 1808
   },
   "perfil": {
-   "informado": 1969,
-   "sombra": 1969
+   "informado": 1974,
+   "sombra": 1974
   },
   "popular": {
-   "informado": 654,
-   "sombra": 654
+   "informado": 658,
+   "sombra": 658
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [],
+ "ejemplos_solo_sombra": [
+  {
+   "dia": "2026-12-04",
+   "id": "ddfd47691253",
+   "titulo": "Con doblete de Agostina Holzheier, la Selección femenina venció a Uruguay y cerró una fecha FIFA per"
+  }
+ ],
  "ejemplos": [
   {
    "dia": "2026-12-02",
@@ -74,8 +81,8 @@
    "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
     "home_top10_corridas": {
-     "informado": 34,
-     "sombra": 33
+     "informado": 35,
+     "sombra": 34
     }
    }
   },
@@ -86,8 +93,8 @@
    "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
    "campos": {
     "home_top10_corridas": {
-     "informado": 21,
-     "sombra": 20
+     "informado": 22,
+     "sombra": 21
     }
    }
   },
@@ -98,8 +105,8 @@
    "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
    "campos": {
     "home_top10_corridas": {
-     "informado": 21,
-     "sombra": 20
+     "informado": 22,
+     "sombra": 21
     }
    }
   },
@@ -110,8 +117,8 @@
    "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
    "campos": {
     "home_top10_corridas": {
-     "informado": 27,
-     "sombra": 26
+     "informado": 28,
+     "sombra": 27
     }
    }
   },
@@ -122,8 +129,8 @@
    "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
    "campos": {
     "home_top10_corridas": {
-     "informado": 21,
-     "sombra": 20
+     "informado": 22,
+     "sombra": 21
     }
    }
   },
@@ -134,8 +141,8 @@
    "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
    "campos": {
     "home_top10_corridas": {
-     "informado": 28,
-     "sombra": 27
+     "informado": 29,
+     "sombra": 28
     }
    }
   },
@@ -158,8 +165,8 @@
    "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
    "campos": {
     "home_top10_corridas": {
-     "informado": 21,
-     "sombra": 20
+     "informado": 22,
+     "sombra": 21
     }
    }
   },
@@ -191,7 +198,7 @@
    "dia": "2026-12-04",
    "id": "0c38a2dd0e8b",
    "diario": "lanacion",
-   "titulo": "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus famil",
+   "titulo": "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe con sus familias",
    "campos": {
     "fecha": {
      "informado": "2026-12-04T18:53:26+00:00",
@@ -211,9 +218,12 @@
     },
     "titulos_anteriores": {
      "informado": [
-      "Maneja 7000 hectáreas: les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias"
+      "Maneja 7000 hectáreas: les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias",
+      "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias"
      ],
-     "sombra": null
+     "sombra": [
+      "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias"
+     ]
     }
    }
   },
@@ -236,8 +246,8 @@
    "titulo": "Cumbre del Mercosur: Milei evitó saludar a Lula y cuestionó las reglas del bloque",
    "campos": {
     "home_top10_corridas": {
-     "informado": 6,
-     "sombra": 5
+     "informado": 7,
+     "sombra": 6
     }
    }
   },
