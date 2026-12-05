@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-05T05:01:08+00:00",
- "informado_inicio": "2026-12-05T04:59:19+00:00",
- "sombra_inicio": "2026-12-05T04:59:28+00:00",
- "diferencia_segundos": 9,
+ "verificado": "2026-12-05T07:01:21+00:00",
+ "informado_inicio": "2026-12-05T06:59:42+00:00",
+ "sombra_inicio": "2026-12-05T06:59:50+00:00",
+ "diferencia_segundos": 8,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 17315,
-  "sombra": 17315,
-  "comunes": 17315,
+  "informado": 17371,
+  "sombra": 17371,
+  "comunes": 17371,
   "solo_informado": 0,
   "solo_sombra": 0,
   "comunes_con_diferencias": 46,
-  "afectadas_pct": 0.27
+  "afectadas_pct": 0.26
  },
  "campos_distintos": {
   "home_top10_corridas": 36,
@@ -32,32 +32,32 @@
    "sombra": 1651
   },
   "clarin": {
-   "informado": 2513,
-   "sombra": 2513
+   "informado": 2517,
+   "sombra": 2517
   },
   "cronista": {
    "informado": 1457,
    "sombra": 1457
   },
   "infobae": {
-   "informado": 2153,
-   "sombra": 2153
+   "informado": 2170,
+   "sombra": 2170
   },
   "lanacion": {
-   "informado": 3313,
-   "sombra": 3313
+   "informado": 3326,
+   "sombra": 3326
   },
   "ole": {
    "informado": 1711,
    "sombra": 1711
   },
   "pagina12": {
-   "informado": 1859,
-   "sombra": 1859
+   "informado": 1861,
+   "sombra": 1861
   },
   "perfil": {
-   "informado": 1999,
-   "sombra": 1999
+   "informado": 2019,
+   "sombra": 2019
   },
   "popular": {
    "informado": 659,
@@ -74,8 +74,8 @@
    "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
     "home_top10_corridas": {
-     "informado": 37,
-     "sombra": 36
+     "informado": 38,
+     "sombra": 37
     }
    }
   },
@@ -86,8 +86,8 @@
    "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
    "campos": {
     "home_top10_corridas": {
-     "informado": 24,
-     "sombra": 23
+     "informado": 25,
+     "sombra": 24
     }
    }
   },
@@ -98,8 +98,8 @@
    "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
    "campos": {
     "home_top10_corridas": {
-     "informado": 24,
-     "sombra": 23
+     "informado": 25,
+     "sombra": 24
     }
    }
   },
@@ -110,8 +110,8 @@
    "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
    "campos": {
     "home_top10_corridas": {
-     "informado": 30,
-     "sombra": 29
+     "informado": 31,
+     "sombra": 30
     }
    }
   },
@@ -122,8 +122,8 @@
    "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
    "campos": {
     "home_top10_corridas": {
-     "informado": 24,
-     "sombra": 23
+     "informado": 25,
+     "sombra": 24
     }
    }
   },
@@ -134,8 +134,8 @@
    "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
    "campos": {
     "home_top10_corridas": {
-     "informado": 31,
-     "sombra": 30
+     "informado": 32,
+     "sombra": 31
     }
    }
   },
@@ -158,8 +158,8 @@
    "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
    "campos": {
     "home_top10_corridas": {
-     "informado": 24,
-     "sombra": 23
+     "informado": 25,
+     "sombra": 24
     }
    }
   },
@@ -239,8 +239,8 @@
    "titulo": "Cumbre del Mercosur: Milei evitó saludar a Lula y cuestionó las reglas del bloque",
    "campos": {
     "home_top10_corridas": {
-     "informado": 9,
-     "sombra": 8
+     "informado": 10,
+     "sombra": 9
     }
    }
   },
