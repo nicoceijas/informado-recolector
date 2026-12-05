@@ -1,25 +1,25 @@
 {
- "verificado": "2026-12-05T11:01:12+00:00",
- "informado_inicio": "2026-12-05T10:50:13+00:00",
- "sombra_inicio": "2026-12-05T11:00:10+00:00",
- "diferencia_segundos": 597,
+ "verificado": "2026-12-05T13:02:03+00:00",
+ "informado_inicio": "2026-12-05T13:00:23+00:00",
+ "sombra_inicio": "2026-12-05T13:00:28+00:00",
+ "diferencia_segundos": 5,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 17473,
-  "sombra": 17476,
-  "comunes": 17473,
+  "informado": 17544,
+  "sombra": 17544,
+  "comunes": 17544,
   "solo_informado": 0,
-  "solo_sombra": 3,
-  "comunes_con_diferencias": 92,
-  "afectadas_pct": 0.54
+  "solo_sombra": 0,
+  "comunes_con_diferencias": 46,
+  "afectadas_pct": 0.26
  },
  "campos_distintos": {
-  "home_top10_corridas": 60,
-  "home_mejor_pos": 26,
+  "home_top10_corridas": 36,
   "fuentes": 6,
-  "bajada": 2,
+  "home_mejor_pos": 4,
   "fecha": 1,
   "titulos_anteriores": 1,
+  "bajada": 1,
   "titulo_de": 1
  },
  "errores_de_fuentes": {
@@ -28,84 +28,114 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1652,
-   "sombra": 1652
+   "informado": 1660,
+   "sombra": 1660
   },
   "clarin": {
-   "informado": 2560,
-   "sombra": 2562,
-   "solo_sombra": 2
+   "informado": 2567,
+   "sombra": 2567
   },
   "cronista": {
-   "informado": 1463,
-   "sombra": 1463
+   "informado": 1475,
+   "sombra": 1475
   },
   "infobae": {
-   "informado": 2174,
-   "sombra": 2174
+   "informado": 2179,
+   "sombra": 2179
   },
   "lanacion": {
-   "informado": 3349,
-   "sombra": 3349
+   "informado": 3362,
+   "sombra": 3362
   },
   "ole": {
-   "informado": 1713,
-   "sombra": 1714,
-   "solo_sombra": 1
+   "informado": 1721,
+   "sombra": 1721
   },
   "pagina12": {
-   "informado": 1862,
-   "sombra": 1862
+   "informado": 1867,
+   "sombra": 1867
   },
   "perfil": {
-   "informado": 2040,
-   "sombra": 2040
+   "informado": 2051,
+   "sombra": 2051
   },
   "popular": {
-   "informado": 660,
-   "sombra": 660
+   "informado": 662,
+   "sombra": 662
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-05",
-   "id": "062e1b6651a3",
-   "titulo": "Tragedia en Perú: fallecieron cuatro futbolistas tras caer por un barranco con su camioneta"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "88f2401eac2a",
-   "titulo": "Pablo Acedo, 33 años, dejó Sevilla para cumplir su sueño en un pueblo de Cádiz: \"Ser panadero en la "
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "cf17aacdb2c2",
-   "titulo": "Cómo congelar frutas y verduras para que duren más tiempo: el paso a paso y los errores a evitar"
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
-   "dia": "2026-12-03",
-   "id": "8012b7a16659",
-   "diario": "clarin",
-   "titulo": "Graham Greene, Enrique Wernicke y Sergio Pitol: lo que queda de los días",
+   "dia": "2026-12-02",
+   "id": "6fb8b7ecb5ab",
+   "diario": "ambito",
+   "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
-    "home_mejor_pos": {
-     "informado": 75,
-     "sombra": 74
+    "home_top10_corridas": {
+     "informado": 41,
+     "sombra": 40
     }
    }
   },
   {
    "dia": "2026-12-03",
-   "id": "af463f04465b",
-   "diario": "clarin",
-   "titulo": "Diputados se anotó un poroto",
+   "id": "0586914cf948",
+   "diario": "ambito",
+   "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
    "campos": {
-    "home_mejor_pos": {
-     "informado": 105,
-     "sombra": 104
+    "home_top10_corridas": {
+     "informado": 28,
+     "sombra": 27
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "0aea191217bc",
+   "diario": "ambito",
+   "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 28,
+     "sombra": 27
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "49f2568da4a5",
+   "diario": "ambito",
+   "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 34,
+     "sombra": 33
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "5cfdeeed1e1d",
+   "diario": "ambito",
+   "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 28,
+     "sombra": 27
+    }
+   }
+  },
+  {
+   "dia": "2026-12-03",
+   "id": "66cdf20cb756",
+   "diario": "ambito",
+   "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
+   "campos": {
+    "home_top10_corridas": {
+     "informado": 35,
+     "sombra": 34
     }
    }
   },
@@ -123,13 +153,13 @@
   },
   {
    "dia": "2026-12-03",
-   "id": "fbfef2d84f3d",
-   "diario": "clarin",
-   "titulo": "Javier Daulte: \"Estuve muy cerca de ir a la Guerra de Malvinas\"",
+   "id": "c179308b9ec4",
+   "diario": "ambito",
+   "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
    "campos": {
-    "home_mejor_pos": {
-     "informado": 77,
-     "sombra": 76
+    "home_top10_corridas": {
+     "informado": 28,
+     "sombra": 27
     }
    }
   },
@@ -154,18 +184,6 @@
     "home_top10_corridas": {
      "informado": 7,
      "sombra": 6
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "095f0779db1c",
-   "diario": "clarin",
-   "titulo": "Las dos Españas en una",
-   "campos": {
-    "home_mejor_pos": {
-     "informado": 50,
-     "sombra": 49
     }
    }
   },
@@ -199,18 +217,6 @@
      "sombra": [
       "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al Caribe con sus familias"
      ]
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "10fe3a78d00c",
-   "diario": "popular",
-   "titulo": "Las dos dudas de Almirón en Rosario Central para enfrentar a Boca por las semifinales",
-   "campos": {
-    "home_top10_corridas": {
-     "informado": 1,
-     "sombra": 2
     }
    }
   },
@@ -260,37 +266,13 @@
   },
   {
    "dia": "2026-12-04",
-   "id": "27dd61594656",
-   "diario": "pagina12",
-   "titulo": "Kicillof y otra contracumbre internacional a metros de Milei: se reunió con Lula y Orsi",
-   "campos": {
-    "home_top10_corridas": {
-     "informado": 6,
-     "sombra": 7
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "2d36ed94ab7e",
+   "id": "36891120194f",
    "diario": "popular",
-   "titulo": "Las industrias prevén más despidos que incorporaciones para el 2027",
+   "titulo": "Lula apuntó contra los pedidos de flexibilización de Argentina, Uruguay y Bolivia",
    "campos": {
     "home_top10_corridas": {
-     "informado": 8,
-     "sombra": 9
-    }
-   }
-  },
-  {
-   "dia": "2026-12-04",
-   "id": "322e54009537",
-   "diario": "perfil",
-   "titulo": "Milei solo pudo romper el martillo del Mercosur y al final le dio aire a Lula para que Brasil se cor",
-   "campos": {
-    "home_top10_corridas": {
-     "informado": 8,
-     "sombra": 9
+     "informado": 3,
+     "sombra": 2
     }
    }
   }
