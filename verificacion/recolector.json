@@ -1,15 +1,15 @@
 {
- "verificado": "2026-12-05T01:00:48+00:00",
- "informado_inicio": "2026-12-05T00:58:53+00:00",
- "sombra_inicio": "2026-12-05T00:59:10+00:00",
- "diferencia_segundos": 17,
+ "verificado": "2026-12-05T03:01:01+00:00",
+ "informado_inicio": "2026-12-05T02:59:09+00:00",
+ "sombra_inicio": "2026-12-05T02:59:19+00:00",
+ "diferencia_segundos": 10,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 17150,
-  "sombra": 17151,
-  "comunes": 17150,
+  "informado": 17179,
+  "sombra": 17179,
+  "comunes": 17179,
   "solo_informado": 0,
-  "solo_sombra": 1,
+  "solo_sombra": 0,
   "comunes_con_diferencias": 46,
   "afectadas_pct": 0.27
  },
@@ -28,51 +28,44 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1640,
-   "sombra": 1640
+   "informado": 1642,
+   "sombra": 1642
   },
   "clarin": {
-   "informado": 2505,
-   "sombra": 2506,
-   "solo_sombra": 1
+   "informado": 2508,
+   "sombra": 2508
   },
   "cronista": {
    "informado": 1455,
    "sombra": 1455
   },
   "infobae": {
-   "informado": 2135,
-   "sombra": 2135
+   "informado": 2138,
+   "sombra": 2138
   },
   "lanacion": {
-   "informado": 3269,
-   "sombra": 3269
+   "informado": 3275,
+   "sombra": 3275
   },
   "ole": {
-   "informado": 1706,
-   "sombra": 1706
+   "informado": 1711,
+   "sombra": 1711
   },
   "pagina12": {
-   "informado": 1808,
-   "sombra": 1808
+   "informado": 1812,
+   "sombra": 1812
   },
   "perfil": {
-   "informado": 1974,
-   "sombra": 1974
+   "informado": 1979,
+   "sombra": 1979
   },
   "popular": {
-   "informado": 658,
-   "sombra": 658
+   "informado": 659,
+   "sombra": 659
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-04",
-   "id": "ddfd47691253",
-   "titulo": "Con doblete de Agostina Holzheier, la Selección femenina venció a Uruguay y cerró una fecha FIFA per"
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
    "dia": "2026-12-02",
@@ -81,8 +74,8 @@
    "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
     "home_top10_corridas": {
-     "informado": 35,
-     "sombra": 34
+     "informado": 36,
+     "sombra": 35
     }
    }
   },
@@ -93,8 +86,8 @@
    "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
    "campos": {
     "home_top10_corridas": {
-     "informado": 22,
-     "sombra": 21
+     "informado": 23,
+     "sombra": 22
     }
    }
   },
@@ -105,8 +98,8 @@
    "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
    "campos": {
     "home_top10_corridas": {
-     "informado": 22,
-     "sombra": 21
+     "informado": 23,
+     "sombra": 22
     }
    }
   },
@@ -117,8 +110,8 @@
    "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
    "campos": {
     "home_top10_corridas": {
-     "informado": 28,
-     "sombra": 27
+     "informado": 29,
+     "sombra": 28
     }
    }
   },
@@ -129,8 +122,8 @@
    "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
    "campos": {
     "home_top10_corridas": {
-     "informado": 22,
-     "sombra": 21
+     "informado": 23,
+     "sombra": 22
     }
    }
   },
@@ -141,8 +134,8 @@
    "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
    "campos": {
     "home_top10_corridas": {
-     "informado": 29,
-     "sombra": 28
+     "informado": 30,
+     "sombra": 29
     }
    }
   },
@@ -165,8 +158,8 @@
    "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
    "campos": {
     "home_top10_corridas": {
-     "informado": 22,
-     "sombra": 21
+     "informado": 23,
+     "sombra": 22
     }
    }
   },
@@ -246,8 +239,8 @@
    "titulo": "Cumbre del Mercosur: Milei evitó saludar a Lula y cuestionó las reglas del bloque",
    "campos": {
     "home_top10_corridas": {
-     "informado": 7,
-     "sombra": 6
+     "informado": 8,
+     "sombra": 7
     }
    }
   },
