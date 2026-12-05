@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-05T09:02:45+00:00",
- "informado_inicio": "2026-12-05T08:59:52+00:00",
- "sombra_inicio": "2026-12-05T09:00:03+00:00",
- "diferencia_segundos": 11,
+ "verificado": "2026-12-05T10:51:20+00:00",
+ "informado_inicio": "2026-12-05T10:50:13+00:00",
+ "sombra_inicio": "2026-12-05T10:50:22+00:00",
+ "diferencia_segundos": 9,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 17410,
-  "sombra": 17429,
-  "comunes": 17410,
+  "informado": 17473,
+  "sombra": 17473,
+  "comunes": 17473,
   "solo_informado": 0,
-  "solo_sombra": 19,
+  "solo_sombra": 0,
   "comunes_con_diferencias": 46,
-  "afectadas_pct": 0.37
+  "afectadas_pct": 0.26
  },
  "campos_distintos": {
   "home_top10_corridas": 36,
@@ -28,96 +28,44 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1651,
-   "sombra": 1651
+   "informado": 1652,
+   "sombra": 1652
   },
   "clarin": {
-   "informado": 2526,
-   "sombra": 2545,
-   "solo_sombra": 19
+   "informado": 2560,
+   "sombra": 2560
   },
   "cronista": {
-   "informado": 1457,
-   "sombra": 1457
+   "informado": 1463,
+   "sombra": 1463
   },
   "infobae": {
-   "informado": 2171,
-   "sombra": 2171
+   "informado": 2174,
+   "sombra": 2174
   },
   "lanacion": {
-   "informado": 3336,
-   "sombra": 3336
+   "informado": 3349,
+   "sombra": 3349
   },
   "ole": {
-   "informado": 1712,
-   "sombra": 1712
+   "informado": 1713,
+   "sombra": 1713
   },
   "pagina12": {
    "informado": 1862,
    "sombra": 1862
   },
   "perfil": {
-   "informado": 2036,
-   "sombra": 2036
+   "informado": 2040,
+   "sombra": 2040
   },
   "popular": {
-   "informado": 659,
-   "sombra": 659
+   "informado": 660,
+   "sombra": 660
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-05",
-   "id": "038549812ddd",
-   "titulo": "El video de Milei, sin palabras"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "0b32b4c64449",
-   "titulo": "El fantasma de Chernobyl, 40 años después"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "0efb4607ac68",
-   "titulo": "El productor más reconocido de Malbec en Chile compara sus vinos con los argentinos: “los nuestros s"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "15ea14ef1000",
-   "titulo": "Los 20 libros más leídos del año: Selva Almada, Bioy Casares, Carrère y Aira entre otros"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "1e826708276a",
-   "titulo": "De un hallazgo en la cordillera a una inversión de US$ 8.700 millones: la historia de Vicuña"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "24ba76bf9251",
-   "titulo": "Estafas con camionetas 4x4: estaba por salir de la cárcel y descubrieron que había armado otra conce"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "28b70fedaf72",
-   "titulo": "Boca tiene que cuidar la cabeza: por qué el factor anímico y el impacto mental son claves para ganar"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "548e18e42e80",
-   "titulo": "Del éxito en Los Pumas 7's al XV: el camino de Tobías Wade para convertirse en el Puma 915"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "5872f72ebf35",
-   "titulo": "Turismo Carretera: 15 candidatos al título, cuatro favoritos y múltiples combinaciones matemáticas p"
-  },
-  {
-   "dia": "2026-12-05",
-   "id": "652df5fc5c0b",
-   "titulo": "Pichi Mahuida: el lugar menos poblado de Argentina"
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
    "dia": "2026-12-02",
@@ -126,8 +74,8 @@
    "titulo": "Según la UCA, la pobreza llegó al 43,4% y creció el deterioro social en 2026",
    "campos": {
     "home_top10_corridas": {
-     "informado": 39,
-     "sombra": 38
+     "informado": 40,
+     "sombra": 39
     }
    }
   },
@@ -138,8 +86,8 @@
    "titulo": "La agenda de Javier Milei en Uruguay: reunión con Yamandú Orsi y traspaso de la presidencia del Merc",
    "campos": {
     "home_top10_corridas": {
-     "informado": 26,
-     "sombra": 25
+     "informado": 27,
+     "sombra": 26
     }
    }
   },
@@ -150,8 +98,8 @@
    "titulo": "RIGI: aseguran que las pymes argentinas ya producen el 70% de los bienes metalmecánicos que demandar",
    "campos": {
     "home_top10_corridas": {
-     "informado": 26,
-     "sombra": 25
+     "informado": 27,
+     "sombra": 26
     }
    }
   },
@@ -162,8 +110,8 @@
    "titulo": "El Bitcoin se hunde 10% y toca mínimos de más de dos años en medio de una fuerte ola de ventas de cr",
    "campos": {
     "home_top10_corridas": {
-     "informado": 32,
-     "sombra": 31
+     "informado": 33,
+     "sombra": 32
     }
    }
   },
@@ -174,8 +122,8 @@
    "titulo": "El acuerdo comercial con EEUU consiguió consensos en el Senado y se votará en dos semanas",
    "campos": {
     "home_top10_corridas": {
-     "informado": 26,
-     "sombra": 25
+     "informado": 27,
+     "sombra": 26
     }
    }
   },
@@ -186,8 +134,8 @@
    "titulo": "Dólar: la cobertura cambiaria superó los u$s17.000 millones y ya es mayor que en octubre de 2025",
    "campos": {
     "home_top10_corridas": {
-     "informado": 33,
-     "sombra": 32
+     "informado": 34,
+     "sombra": 33
     }
    }
   },
@@ -210,8 +158,8 @@
    "titulo": "El BCRA compró casi u$s100 millones en el mes y las reservas volvieron a superar los u$s49.000 millo",
    "campos": {
     "home_top10_corridas": {
-     "informado": 26,
-     "sombra": 25
+     "informado": 27,
+     "sombra": 26
     }
    }
   },
