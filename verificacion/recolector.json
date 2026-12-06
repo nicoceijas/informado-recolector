@@ -1,13 +1,13 @@
 {
- "verificado": "2026-12-06T19:05:44+00:00",
- "informado_inicio": "2026-12-06T19:04:02+00:00",
- "sombra_inicio": "2026-12-06T19:04:07+00:00",
- "diferencia_segundos": 5,
+ "verificado": "2026-12-06T21:06:20+00:00",
+ "informado_inicio": "2026-12-06T21:04:23+00:00",
+ "sombra_inicio": "2026-12-06T21:04:31+00:00",
+ "diferencia_segundos": 8,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 18723,
-  "sombra": 18723,
-  "comunes": 18723,
+  "informado": 18820,
+  "sombra": 18820,
+  "comunes": 18820,
   "solo_informado": 0,
   "solo_sombra": 0,
   "comunes_con_diferencias": 52,
@@ -28,40 +28,40 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1740,
-   "sombra": 1740
+   "informado": 1743,
+   "sombra": 1743
   },
   "clarin": {
-   "informado": 2723,
-   "sombra": 2723
+   "informado": 2737,
+   "sombra": 2737
   },
   "cronista": {
-   "informado": 1546,
-   "sombra": 1546
+   "informado": 1548,
+   "sombra": 1548
   },
   "infobae": {
-   "informado": 2313,
-   "sombra": 2313
+   "informado": 2327,
+   "sombra": 2327
   },
   "lanacion": {
-   "informado": 3629,
-   "sombra": 3629
+   "informado": 3658,
+   "sombra": 3658
   },
   "ole": {
-   "informado": 1843,
-   "sombra": 1843
+   "informado": 1858,
+   "sombra": 1858
   },
   "pagina12": {
-   "informado": 2034,
-   "sombra": 2034
+   "informado": 2043,
+   "sombra": 2043
   },
   "perfil": {
-   "informado": 2198,
-   "sombra": 2198
+   "informado": 2206,
+   "sombra": 2206
   },
   "popular": {
-   "informado": 697,
-   "sombra": 697
+   "informado": 700,
+   "sombra": 700
   }
  },
  "ejemplos_solo_informado": [],
