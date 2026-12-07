@@ -1,22 +1,22 @@
 {
- "verificado": "2026-12-07T13:07:55+00:00",
- "informado_inicio": "2026-12-07T13:06:31+00:00",
- "sombra_inicio": "2026-12-07T13:06:47+00:00",
- "diferencia_segundos": 16,
+ "verificado": "2026-12-07T15:07:59+00:00",
+ "informado_inicio": "2026-12-07T15:06:43+00:00",
+ "sombra_inicio": "2026-12-07T15:06:55+00:00",
+ "diferencia_segundos": 12,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 19543,
-  "sombra": 19543,
-  "comunes": 19543,
+  "informado": 19658,
+  "sombra": 19660,
+  "comunes": 19658,
   "solo_informado": 0,
-  "solo_sombra": 0,
-  "comunes_con_diferencias": 63,
-  "afectadas_pct": 0.32
+  "solo_sombra": 2,
+  "comunes_con_diferencias": 81,
+  "afectadas_pct": 0.42
  },
  "campos_distintos": {
   "home_top10_corridas": 36,
-  "home_mejor_pos": 14,
-  "fuentes": 12,
+  "home_mejor_pos": 31,
+  "fuentes": 13,
   "fecha": 2,
   "bajada": 2,
   "titulo_de": 2,
@@ -28,44 +28,56 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1765,
-   "sombra": 1765
+   "informado": 1773,
+   "sombra": 1773
   },
   "clarin": {
-   "informado": 2832,
-   "sombra": 2832
+   "informado": 2846,
+   "sombra": 2846
   },
   "cronista": {
-   "informado": 1584,
-   "sombra": 1584
+   "informado": 1594,
+   "sombra": 1594
   },
   "infobae": {
-   "informado": 2407,
-   "sombra": 2407
+   "informado": 2420,
+   "sombra": 2420
   },
   "lanacion": {
-   "informado": 3827,
-   "sombra": 3827
+   "informado": 3858,
+   "sombra": 3860,
+   "solo_sombra": 2
   },
   "ole": {
-   "informado": 1990,
-   "sombra": 1990
+   "informado": 2001,
+   "sombra": 2001
   },
   "pagina12": {
-   "informado": 2144,
-   "sombra": 2144
+   "informado": 2160,
+   "sombra": 2160
   },
   "perfil": {
-   "informado": 2269,
-   "sombra": 2269
+   "informado": 2276,
+   "sombra": 2276
   },
   "popular": {
-   "informado": 725,
-   "sombra": 725
+   "informado": 730,
+   "sombra": 730
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [],
+ "ejemplos_solo_sombra": [
+  {
+   "dia": "2026-12-07",
+   "id": "7a3cd706afc5",
+   "titulo": "Cuándo y dónde juegan Colón vs. Deportivo Madryn por la final por el ascenso"
+  },
+  {
+   "dia": "2026-12-07",
+   "id": "c70986418050",
+   "titulo": "Por qué la carne se está volviendo cada vez más cara, excepto la de cerdo"
+  }
+ ],
  "ejemplos": [
   {
    "dia": "2026-12-02",
