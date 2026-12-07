@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-07T15:07:59+00:00",
- "informado_inicio": "2026-12-07T15:06:43+00:00",
- "sombra_inicio": "2026-12-07T15:06:55+00:00",
- "diferencia_segundos": 12,
+ "verificado": "2026-12-07T17:08:25+00:00",
+ "informado_inicio": "2026-12-07T17:07:05+00:00",
+ "sombra_inicio": "2026-12-07T17:07:16+00:00",
+ "diferencia_segundos": 11,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 19658,
-  "sombra": 19660,
-  "comunes": 19658,
+  "informado": 19774,
+  "sombra": 19775,
+  "comunes": 19774,
   "solo_informado": 0,
-  "solo_sombra": 2,
+  "solo_sombra": 1,
   "comunes_con_diferencias": 81,
-  "afectadas_pct": 0.42
+  "afectadas_pct": 0.41
  },
  "campos_distintos": {
   "home_top10_corridas": 36,
@@ -20,7 +20,9 @@
   "fecha": 2,
   "bajada": 2,
   "titulo_de": 2,
-  "titulos_anteriores": 1
+  "titulos_anteriores": 1,
+  "motivo": 1,
+  "palabras_clave": 1
  },
  "errores_de_fuentes": {
   "informado": 0,
@@ -28,54 +30,49 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1773,
-   "sombra": 1773
+   "informado": 1783,
+   "sombra": 1783
   },
   "clarin": {
-   "informado": 2846,
-   "sombra": 2846
+   "informado": 2859,
+   "sombra": 2860,
+   "solo_sombra": 1
   },
   "cronista": {
-   "informado": 1594,
-   "sombra": 1594
+   "informado": 1598,
+   "sombra": 1598
   },
   "infobae": {
-   "informado": 2420,
-   "sombra": 2420
+   "informado": 2438,
+   "sombra": 2438
   },
   "lanacion": {
-   "informado": 3858,
-   "sombra": 3860,
-   "solo_sombra": 2
+   "informado": 3878,
+   "sombra": 3878
   },
   "ole": {
-   "informado": 2001,
-   "sombra": 2001
+   "informado": 2013,
+   "sombra": 2013
   },
   "pagina12": {
-   "informado": 2160,
-   "sombra": 2160
+   "informado": 2167,
+   "sombra": 2167
   },
   "perfil": {
-   "informado": 2276,
-   "sombra": 2276
+   "informado": 2303,
+   "sombra": 2303
   },
   "popular": {
-   "informado": 730,
-   "sombra": 730
+   "informado": 735,
+   "sombra": 735
   }
  },
  "ejemplos_solo_informado": [],
  "ejemplos_solo_sombra": [
   {
    "dia": "2026-12-07",
-   "id": "7a3cd706afc5",
-   "titulo": "Cuándo y dónde juegan Colón vs. Deportivo Madryn por la final por el ascenso"
-  },
-  {
-   "dia": "2026-12-07",
-   "id": "c70986418050",
-   "titulo": "Por qué la carne se está volviendo cada vez más cara, excepto la de cerdo"
+   "id": "aef5100ad1cd",
+   "titulo": "Italia eliminó a Brasil del Mundial Sub 17 en una dramática definición por penales con un Gato como "
   }
  ],
  "ejemplos": [
