@@ -1,15 +1,15 @@
 {
- "verificado": "2026-12-07T17:08:25+00:00",
- "informado_inicio": "2026-12-07T17:07:05+00:00",
- "sombra_inicio": "2026-12-07T17:07:16+00:00",
- "diferencia_segundos": 11,
+ "verificado": "2026-12-07T19:08:39+00:00",
+ "informado_inicio": "2026-12-07T19:07:13+00:00",
+ "sombra_inicio": "2026-12-07T19:07:34+00:00",
+ "diferencia_segundos": 21,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 19774,
-  "sombra": 19775,
-  "comunes": 19774,
+  "informado": 19879,
+  "sombra": 19879,
+  "comunes": 19879,
   "solo_informado": 0,
-  "solo_sombra": 1,
+  "solo_sombra": 0,
   "comunes_con_diferencias": 81,
   "afectadas_pct": 0.41
  },
@@ -30,51 +30,44 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1783,
-   "sombra": 1783
+   "informado": 1792,
+   "sombra": 1792
   },
   "clarin": {
-   "informado": 2859,
-   "sombra": 2860,
-   "solo_sombra": 1
+   "informado": 2870,
+   "sombra": 2870
   },
   "cronista": {
-   "informado": 1598,
-   "sombra": 1598
+   "informado": 1602,
+   "sombra": 1602
   },
   "infobae": {
-   "informado": 2438,
-   "sombra": 2438
+   "informado": 2457,
+   "sombra": 2457
   },
   "lanacion": {
-   "informado": 3878,
-   "sombra": 3878
+   "informado": 3899,
+   "sombra": 3899
   },
   "ole": {
-   "informado": 2013,
-   "sombra": 2013
+   "informado": 2029,
+   "sombra": 2029
   },
   "pagina12": {
-   "informado": 2167,
-   "sombra": 2167
+   "informado": 2174,
+   "sombra": 2174
   },
   "perfil": {
-   "informado": 2303,
-   "sombra": 2303
+   "informado": 2317,
+   "sombra": 2317
   },
   "popular": {
-   "informado": 735,
-   "sombra": 735
+   "informado": 739,
+   "sombra": 739
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-07",
-   "id": "aef5100ad1cd",
-   "titulo": "Italia eliminó a Brasil del Mundial Sub 17 en una dramática definición por penales con un Gato como "
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
    "dia": "2026-12-02",
