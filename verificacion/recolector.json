@@ -1,25 +1,25 @@
 {
- "verificado": "2026-12-08T03:10:17+00:00",
- "informado_inicio": "2026-12-08T03:08:25+00:00",
- "sombra_inicio": "2026-12-08T03:08:39+00:00",
- "diferencia_segundos": 14,
+ "verificado": "2026-12-08T05:08:05+00:00",
+ "informado_inicio": "2026-12-08T05:06:28+00:00",
+ "sombra_inicio": "2026-12-08T05:06:31+00:00",
+ "diferencia_segundos": 3,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 20287,
-  "sombra": 20290,
-  "comunes": 20287,
+  "informado": 20329,
+  "sombra": 20329,
+  "comunes": 20329,
   "solo_informado": 0,
-  "solo_sombra": 3,
-  "comunes_con_diferencias": 98,
-  "afectadas_pct": 0.5
+  "solo_sombra": 0,
+  "comunes_con_diferencias": 97,
+  "afectadas_pct": 0.48
  },
  "campos_distintos": {
-  "home_mejor_pos": 43,
+  "home_mejor_pos": 42,
   "home_top10_corridas": 40,
   "fuentes": 16,
-  "titulo_de": 5,
-  "bajada": 3,
+  "titulo_de": 4,
   "fecha": 2,
+  "bajada": 2,
   "palabras_clave": 2,
   "titulos_anteriores": 1,
   "motivo": 1
@@ -30,37 +30,36 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1825,
-   "sombra": 1825
+   "informado": 1827,
+   "sombra": 1827
   },
   "clarin": {
-   "informado": 2903,
-   "sombra": 2903
+   "informado": 2907,
+   "sombra": 2907
   },
   "cronista": {
    "informado": 1609,
    "sombra": 1609
   },
   "infobae": {
-   "informado": 2501,
-   "sombra": 2501
+   "informado": 2509,
+   "sombra": 2509
   },
   "lanacion": {
-   "informado": 3957,
-   "sombra": 3960,
-   "solo_sombra": 3
+   "informado": 3973,
+   "sombra": 3973
   },
   "ole": {
    "informado": 2072,
    "sombra": 2072
   },
   "pagina12": {
-   "informado": 2286,
-   "sombra": 2286
+   "informado": 2296,
+   "sombra": 2296
   },
   "perfil": {
-   "informado": 2367,
-   "sombra": 2367
+   "informado": 2369,
+   "sombra": 2369
   },
   "popular": {
    "informado": 767,
@@ -68,23 +67,7 @@
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [
-  {
-   "dia": "2026-12-08",
-   "id": "166e22ec5e9b",
-   "titulo": "La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental"
-  },
-  {
-   "dia": "2026-12-08",
-   "id": "64192ef91e4d",
-   "titulo": "Otra situación de bullying, y seguimos llegando tarde"
-  },
-  {
-   "dia": "2026-12-08",
-   "id": "a6e2c558fdbf",
-   "titulo": "España cambia de rumbo"
-  }
- ],
+ "ejemplos_solo_sombra": [],
  "ejemplos": [
   {
    "dia": "2026-12-02",
