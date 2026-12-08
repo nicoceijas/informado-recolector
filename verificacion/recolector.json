@@ -1,28 +1,28 @@
 {
- "verificado": "2026-12-08T01:09:29+00:00",
- "informado_inicio": "2026-12-08T01:08:13+00:00",
- "sombra_inicio": "2026-12-08T01:08:22+00:00",
- "diferencia_segundos": 9,
+ "verificado": "2026-12-08T03:10:17+00:00",
+ "informado_inicio": "2026-12-08T03:08:25+00:00",
+ "sombra_inicio": "2026-12-08T03:08:39+00:00",
+ "diferencia_segundos": 14,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 20208,
-  "sombra": 20208,
-  "comunes": 20208,
+  "informado": 20287,
+  "sombra": 20290,
+  "comunes": 20287,
   "solo_informado": 0,
-  "solo_sombra": 0,
-  "comunes_con_diferencias": 95,
-  "afectadas_pct": 0.47
+  "solo_sombra": 3,
+  "comunes_con_diferencias": 98,
+  "afectadas_pct": 0.5
  },
  "campos_distintos": {
   "home_mejor_pos": 43,
   "home_top10_corridas": 40,
-  "fuentes": 13,
+  "fuentes": 16,
+  "titulo_de": 5,
+  "bajada": 3,
   "fecha": 2,
-  "bajada": 2,
-  "titulo_de": 2,
+  "palabras_clave": 2,
   "titulos_anteriores": 1,
-  "motivo": 1,
-  "palabras_clave": 1
+  "motivo": 1
  },
  "errores_de_fuentes": {
   "informado": 0,
@@ -30,44 +30,61 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1819,
-   "sombra": 1819
+   "informado": 1825,
+   "sombra": 1825
   },
   "clarin": {
-   "informado": 2900,
-   "sombra": 2900
+   "informado": 2903,
+   "sombra": 2903
   },
   "cronista": {
-   "informado": 1607,
-   "sombra": 1607
+   "informado": 1609,
+   "sombra": 1609
   },
   "infobae": {
-   "informado": 2498,
-   "sombra": 2498
+   "informado": 2501,
+   "sombra": 2501
   },
   "lanacion": {
-   "informado": 3947,
-   "sombra": 3947
+   "informado": 3957,
+   "sombra": 3960,
+   "solo_sombra": 3
   },
   "ole": {
-   "informado": 2071,
-   "sombra": 2071
+   "informado": 2072,
+   "sombra": 2072
   },
   "pagina12": {
-   "informado": 2241,
-   "sombra": 2241
+   "informado": 2286,
+   "sombra": 2286
   },
   "perfil": {
-   "informado": 2362,
-   "sombra": 2362
+   "informado": 2367,
+   "sombra": 2367
   },
   "popular": {
-   "informado": 763,
-   "sombra": 763
+   "informado": 767,
+   "sombra": 767
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [],
+ "ejemplos_solo_sombra": [
+  {
+   "dia": "2026-12-08",
+   "id": "166e22ec5e9b",
+   "titulo": "La disyuntiva entre negacionismo y voluntarismo complica la crisis ambiental"
+  },
+  {
+   "dia": "2026-12-08",
+   "id": "64192ef91e4d",
+   "titulo": "Otra situación de bullying, y seguimos llegando tarde"
+  },
+  {
+   "dia": "2026-12-08",
+   "id": "a6e2c558fdbf",
+   "titulo": "España cambia de rumbo"
+  }
+ ],
  "ejemplos": [
   {
    "dia": "2026-12-02",
