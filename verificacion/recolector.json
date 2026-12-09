@@ -1,26 +1,26 @@
 {
- "verificado": "2026-12-09T21:15:00+00:00",
+ "verificado": "2026-12-09T21:16:35+00:00",
  "informado_inicio": "2026-12-09T21:12:35+00:00",
- "sombra_inicio": "2026-12-09T21:12:46+00:00",
- "diferencia_segundos": 11,
+ "sombra_inicio": "2026-12-09T21:15:33+00:00",
+ "diferencia_segundos": 178,
  "estado": "diferencias menores",
  "notas": {
   "informado": 22649,
-  "sombra": 22649,
+  "sombra": 22653,
   "comunes": 22649,
   "solo_informado": 0,
-  "solo_sombra": 0,
-  "comunes_con_diferencias": 106,
-  "afectadas_pct": 0.47
+  "solo_sombra": 4,
+  "comunes_con_diferencias": 147,
+  "afectadas_pct": 0.67
  },
  "campos_distintos": {
-  "home_top10_corridas": 44,
-  "home_mejor_pos": 43,
+  "home_top10_corridas": 82,
+  "home_mejor_pos": 46,
   "fuentes": 20,
   "titulo_de": 4,
   "fecha": 3,
+  "bajada": 3,
   "titulos_anteriores": 2,
-  "bajada": 2,
   "palabras_clave": 2,
   "motivo": 1
  },
@@ -47,15 +47,18 @@
   },
   "lanacion": {
    "informado": 4425,
-   "sombra": 4425
+   "sombra": 4426,
+   "solo_sombra": 1
   },
   "ole": {
    "informado": 2264,
-   "sombra": 2264
+   "sombra": 2266,
+   "solo_sombra": 2
   },
   "pagina12": {
    "informado": 2506,
-   "sombra": 2506
+   "sombra": 2507,
+   "solo_sombra": 1
   },
   "perfil": {
    "informado": 2632,
@@ -67,7 +70,28 @@
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [],
+ "ejemplos_solo_sombra": [
+  {
+   "dia": "2026-12-09",
+   "id": "125276fcb9a3",
+   "titulo": "Enzo Pérez se baja de Deportivo Maipú: ¿dónde jugará en el 2027?"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": "4fbad94a6f23",
+   "titulo": "La jugada de crack de Nico Paz"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": "c7a5555c46ec",
+   "titulo": "Emergencia sobre emergencia: el temporal que golpeó a Paraguay provocó fuertes daños en Formosa, Mis"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": "ecf2906adbb8",
+   "titulo": "Adriana Lestido: “Me abro a lo que la vida me va poniendo adelante”"
+  }
+ ],
  "ejemplos": [
   {
    "dia": "2026-12-02",
