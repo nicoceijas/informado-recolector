@@ -1,21 +1,21 @@
 {
- "verificado": "2026-12-09T15:14:46+00:00",
- "informado_inicio": "2026-12-09T15:13:30+00:00",
- "sombra_inicio": "2026-12-09T15:13:38+00:00",
- "diferencia_segundos": 8,
+ "verificado": "2026-12-09T17:15:31+00:00",
+ "informado_inicio": "2026-12-09T17:13:40+00:00",
+ "sombra_inicio": "2026-12-09T17:13:50+00:00",
+ "diferencia_segundos": 10,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 22114,
-  "sombra": 22114,
-  "comunes": 22114,
+  "informado": 22279,
+  "sombra": 22282,
+  "comunes": 22279,
   "solo_informado": 0,
-  "solo_sombra": 0,
-  "comunes_con_diferencias": 107,
-  "afectadas_pct": 0.48
+  "solo_sombra": 3,
+  "comunes_con_diferencias": 102,
+  "afectadas_pct": 0.47
  },
  "campos_distintos": {
-  "home_mejor_pos": 46,
   "home_top10_corridas": 44,
+  "home_mejor_pos": 41,
   "fuentes": 19,
   "titulo_de": 4,
   "fecha": 2,
@@ -30,44 +30,61 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 1948,
-   "sombra": 1948
+   "informado": 1962,
+   "sombra": 1962
   },
   "clarin": {
-   "informado": 3229,
-   "sombra": 3229
+   "informado": 3247,
+   "sombra": 3247
   },
   "cronista": {
-   "informado": 1754,
-   "sombra": 1754
+   "informado": 1787,
+   "sombra": 1790,
+   "solo_sombra": 3
   },
   "infobae": {
-   "informado": 2771,
-   "sombra": 2771
+   "informado": 2794,
+   "sombra": 2794
   },
   "lanacion": {
-   "informado": 4326,
-   "sombra": 4326
+   "informado": 4358,
+   "sombra": 4358
   },
   "ole": {
-   "informado": 2219,
-   "sombra": 2219
+   "informado": 2222,
+   "sombra": 2222
   },
   "pagina12": {
-   "informado": 2469,
-   "sombra": 2469
+   "informado": 2479,
+   "sombra": 2479
   },
   "perfil": {
-   "informado": 2560,
-   "sombra": 2560
+   "informado": 2587,
+   "sombra": 2587
   },
   "popular": {
-   "informado": 838,
-   "sombra": 838
+   "informado": 843,
+   "sombra": 843
   }
  },
  "ejemplos_solo_informado": [],
- "ejemplos_solo_sombra": [],
+ "ejemplos_solo_sombra": [
+  {
+   "dia": "2026-12-09",
+   "id": "1edb2c43d4df",
+   "titulo": "El riesgo oculto del S&P 500: un punto débil amenaza las inversiones"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": "79aa2642ac7f",
+   "titulo": "Cuántos días duran los sándwiches de miga en la heladera y el truco para conservarlos más tiempo"
+  },
+  {
+   "dia": "2026-12-09",
+   "id": "c2d18b5893b7",
+   "titulo": "Atención, jubilados de ANSES: quiénes cobrarán $ 750.695 en diciembre antes de Navidad"
+  }
+ ],
  "ejemplos": [
   {
    "dia": "2026-12-02",
