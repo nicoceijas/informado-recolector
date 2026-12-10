@@ -1,72 +1,70 @@
 {
- "verificado": "2026-12-10T09:17:36+00:00",
- "informado_inicio": "2026-12-10T09:15:51+00:00",
- "sombra_inicio": "2026-12-10T09:16:02+00:00",
- "diferencia_segundos": 11,
+ "verificado": "2026-12-10T10:51:27+00:00",
+ "informado_inicio": "2026-12-10T10:49:38+00:00",
+ "sombra_inicio": "2026-12-10T10:49:48+00:00",
+ "diferencia_segundos": 10,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 23178,
-  "sombra": 23179,
-  "comunes": 23178,
+  "informado": 23295,
+  "sombra": 23296,
+  "comunes": 23295,
   "solo_informado": 0,
   "solo_sombra": 1,
-  "comunes_con_diferencias": 205,
-  "afectadas_pct": 0.89
+  "comunes_con_diferencias": 219,
+  "afectadas_pct": 0.94
  },
  "campos_distintos": {
-  "home_mejor_pos": 138,
+  "home_mejor_pos": 139,
   "home_top10_corridas": 50,
-  "fuentes": 22,
-  "titulo_de": 5,
+  "fuentes": 35,
+  "titulo_de": 18,
+  "bajada": 16,
   "fecha": 4,
-  "bajada": 3,
+  "titulos_anteriores": 3,
   "palabras_clave": 3,
-  "titulos_anteriores": 2,
-  "motivo": 2,
-  "tema": 1,
-  "titulo": 1
+  "motivo": 1
  },
  "errores_de_fuentes": {
-  "informado": 0,
-  "sombra": 0
+  "informado": 1,
+  "sombra": 1
  },
  "por_diario": {
   "ambito": {
-   "informado": 1989,
-   "sombra": 1989
+   "informado": 1995,
+   "sombra": 1995
   },
   "clarin": {
-   "informado": 3377,
-   "sombra": 3377
+   "informado": 3420,
+   "sombra": 3420
   },
   "cronista": {
-   "informado": 1865,
-   "sombra": 1865
+   "informado": 1870,
+   "sombra": 1870
   },
   "infobae": {
-   "informado": 2930,
-   "sombra": 2930
+   "informado": 2934,
+   "sombra": 2934
   },
   "lanacion": {
-   "informado": 4529,
-   "sombra": 4529
+   "informado": 4579,
+   "sombra": 4579
   },
   "ole": {
-   "informado": 2313,
-   "sombra": 2313
+   "informado": 2316,
+   "sombra": 2316
   },
   "pagina12": {
-   "informado": 2603,
-   "sombra": 2604,
+   "informado": 2605,
+   "sombra": 2606,
    "solo_sombra": 1
   },
   "perfil": {
-   "informado": 2702,
-   "sombra": 2702
+   "informado": 2704,
+   "sombra": 2704
   },
   "popular": {
-   "informado": 870,
-   "sombra": 870
+   "informado": 872,
+   "sombra": 872
   }
  },
  "ejemplos_solo_informado": [],
