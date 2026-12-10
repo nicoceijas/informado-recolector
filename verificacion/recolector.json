@@ -1,20 +1,20 @@
 {
- "verificado": "2026-12-09T23:16:33+00:00",
- "informado_inicio": "2026-12-09T23:14:34+00:00",
- "sombra_inicio": "2026-12-09T23:14:50+00:00",
- "diferencia_segundos": 16,
+ "verificado": "2026-12-10T01:17:08+00:00",
+ "informado_inicio": "2026-12-10T01:14:53+00:00",
+ "sombra_inicio": "2026-12-10T01:14:57+00:00",
+ "diferencia_segundos": 4,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 22825,
-  "sombra": 22827,
-  "comunes": 22825,
+  "informado": 22949,
+  "sombra": 22950,
+  "comunes": 22949,
   "solo_informado": 0,
-  "solo_sombra": 2,
+  "solo_sombra": 1,
   "comunes_con_diferencias": 205,
-  "afectadas_pct": 0.91
+  "afectadas_pct": 0.9
  },
  "campos_distintos": {
-  "home_mejor_pos": 140,
+  "home_mejor_pos": 139,
   "home_top10_corridas": 50,
   "fuentes": 22,
   "titulo_de": 5,
@@ -30,41 +30,41 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 2012,
-   "sombra": 2012
+   "informado": 2027,
+   "sombra": 2027
   },
   "clarin": {
-   "informado": 3309,
-   "sombra": 3309
+   "informado": 3320,
+   "sombra": 3320
   },
   "cronista": {
-   "informado": 1845,
-   "sombra": 1845
+   "informado": 1848,
+   "sombra": 1848
   },
   "infobae": {
-   "informado": 2861,
-   "sombra": 2861
+   "informado": 2872,
+   "sombra": 2872
   },
   "lanacion": {
-   "informado": 4457,
-   "sombra": 4457
+   "informado": 4476,
+   "sombra": 4476
   },
   "ole": {
-   "informado": 2288,
-   "sombra": 2288
+   "informado": 2309,
+   "sombra": 2309
   },
   "pagina12": {
-   "informado": 2531,
-   "sombra": 2533,
-   "solo_sombra": 2
+   "informado": 2548,
+   "sombra": 2549,
+   "solo_sombra": 1
   },
   "perfil": {
-   "informado": 2647,
-   "sombra": 2647
+   "informado": 2669,
+   "sombra": 2669
   },
   "popular": {
-   "informado": 875,
-   "sombra": 875
+   "informado": 880,
+   "sombra": 880
   }
  },
  "ejemplos_solo_informado": [],
@@ -73,11 +73,6 @@
    "dia": "2026-12-09",
    "id": "8f7aac2ddf6b",
    "titulo": "Matan a tiros al alcalde de una ciudad brasileña que afrontaba un juicio político"
-  },
-  {
-   "dia": "2026-12-09",
-   "id": "b52c1e23a451",
-   "titulo": "Bahía Blanca celebra el Día Nacional del Tango"
   }
  ],
  "ejemplos": [
