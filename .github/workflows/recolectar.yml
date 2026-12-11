@@ -1,12 +1,15 @@
-name: Recolectar (sombra)
+name: Recolectar
 
-# Recolector en sombra (aprobado por Nico el 4/12). Lo lanza «Recolectar» de Informado al empezar cada
-# recolección (clave INFORMADO_AVISOS), así las dos capturas arrancan en el mismo minuto. Usa la
-# configuración de Informado (para comparar igual contra igual), guarda sus notas acá y después compara
-# nota por nota con lo que guardó Informado (comparar_sombra.py → verificacion/recolector.json).
-# Todavía no lo usa nadie: procesamiento sigue leyendo las notas de Informado.
-# Cuando se haga el cambio, este workflow pasa a tener su propio reloj (entorno «reloj», 120 min).
+# Recolector de Informado (paso 3 de la mudanza, aprobado por Nico el 11/12). Hasta el 11/12 corrió en
+# sombra y comparó nota por nota con el de Informado (verificacion/recolector.json); Nico dio la sombra
+# por buena. Lo lanza el reloj de Informado (reloj.yml, cada 2 horas) con la clave INFORMADO_AVISOS,
+# hasta que el reloj pase a Cloudflare. Los horarios de abajo son respaldo. Usa la configuración de
+# Informado, guarda las notas acá y avisa a informado-procesamiento.
+
 on:
+  schedule:
+    - cron: "17 */2 * * *"   # respaldo del reloj: solo corre si la última recolección tiene más de 90 min
+    - cron: "47 */2 * * *"   # ídem
   workflow_dispatch:
 
 permissions:
@@ -24,7 +27,28 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      # El ritmo de 2 horas lo marca reloj.yml. Los horarios de abajo son respaldo: miran la hora de
+      # la última recolección y siguen solo si pasaron más de 90 minutos.
+      - id: ver
+        env:
+          HORARIO: ${{ github.event.schedule }}
+        run: |
+          # Lanzada por el reloj, a mano o por un cambio: corre siempre. Por horario (respaldo): solo si
+          # la última recolección tiene más de 90 minutos, para no duplicar la del reloj.
+          if [ -z "$HORARIO" ]; then echo "correr=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, sys
+          from datetime import datetime, timezone
+          try:
+              inicio = datetime.fromisoformat(json.load(open("datos/ultima_recoleccion.json"))["inicio"])
+              minutos = (datetime.now(timezone.utc) - inicio).total_seconds() / 60
+          except Exception:
+              minutos = 9999
+          print(f"correr={'true' if minutos > 90 else 'false'}")
+          print(f"Última recolección hace {minutos:.0f} min", file=sys.stderr)
+          PY
       - name: Traer la configuración de Informado
+        if: steps.ver.outputs.correr == 'true'
         uses: actions/checkout@v4
         with:
           repository: nicoceijas/informado
@@ -32,22 +56,27 @@ jobs:
           fetch-depth: 1
           sparse-checkout: config
       - uses: actions/setup-python@v5
+        if: steps.ver.outputs.correr == 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt pytest
+        if: steps.ver.outputs.correr == 'true'
       - name: Pruebas
+        if: steps.ver.outputs.correr == 'true'
         run: python -m pytest -q tests
       - name: Recolectar
+        if: steps.ver.outputs.correr == 'true'
         env:
           RECOLECTOR_CONFIG: informado/config
         run: python -m recolector.recolectar
       - name: Guardar datos
+        if: steps.ver.outputs.correr == 'true'
         run: |
           git config user.name "informado-bot"
           git config user.email "informado-bot@users.noreply.github.com"
           git add datos/
-          git commit -q -m "Sombra: recolección $(date -u +%Y-%m-%dT%H:%MZ)" || echo "sin cambios"
+          git commit -q -m "Datos: recolección $(date -u +%Y-%m-%dT%H:%MZ)" || echo "sin cambios"
           guardado=no
           for i in 1 2 3; do
             if git pull -q --rebase -X theirs && git push -q; then guardado=si; break; fi
@@ -55,25 +84,17 @@ jobs:
             sleep 5
           done
           if [ "$guardado" != si ]; then echo "::error::No se pudieron guardar los datos"; exit 1; fi
-      - name: Comparar con la recolección de Informado
+      - name: Avisar a informado-procesamiento que hay notas nuevas
+        if: steps.ver.outputs.correr == 'true'
+        continue-on-error: true   # sin clave, procesamiento lo encuentra en su revisión cada 30 minutos
+        env:
+          GH_TOKEN: ${{ secrets.INFORMADO_AVISOS }}
         run: |
-          # Espera, hasta 15 minutos, a que Informado guarde la recolección que empezó al mismo tiempo.
-          for i in $(seq 1 30); do
-            rm -rf /tmp/inf
-            git clone -q --depth 1 --filter=blob:none --sparse https://github.com/nicoceijas/informado /tmp/inf
-            git -C /tmp/inf sparse-checkout set --no-cone datos/notas datos/ultima_recoleccion.json
-            set +e
-            python comparar_sombra.py /tmp/inf --salida verificacion/recolector.json
-            codigo=$?
-            set -e
-            if [ "$codigo" != 3 ]; then exit "$codigo"; fi
-            sleep 30
+          # Si el aviso falla, la corrida sigue (procesamiento revisa cada 30 minutos), pero queda una advertencia
+          # visible (4/12): antes fallaba en silencio.
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::Falta la clave INFORMADO_AVISOS: queda el respaldo cada 30 minutos."; exit 0; fi
+          for i in 1 2; do
+            gh workflow run procesar.yml --repo nicoceijas/informado-procesamiento --ref main && { echo "Aviso enviado a informado-procesamiento."; exit 0; }
+            sleep 20
           done
-          echo "::warning::Informado no guardó una recolección de la misma vuelta en 15 minutos: no hay con qué comparar."
-      - name: Guardar el resultado
-        if: always()
-        run: |
-          [ -f verificacion/recolector.json ] || exit 0
-          git add verificacion/recolector.json
-          git commit -q -m "Sombra del recolector: $(python3 -c 'import json;d=json.load(open("verificacion/recolector.json"));print(d["estado"], d["informado_inicio"])')" || exit 0
-          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; git rebase --abort 2>/dev/null || true; sleep 5; done
+          echo "::warning::No se pudo avisar a informado-procesamiento (¿venció la clave INFORMADO_AVISOS?). Queda el respaldo cada 30 minutos."
