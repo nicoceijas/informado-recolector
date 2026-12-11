@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-11T13:21:34+00:00",
- "informado_inicio": "2026-12-11T13:19:47+00:00",
- "sombra_inicio": "2026-12-11T13:19:56+00:00",
+ "verificado": "2026-12-11T15:23:36+00:00",
+ "informado_inicio": "2026-12-11T15:20:04+00:00",
+ "sombra_inicio": "2026-12-11T15:20:13+00:00",
  "diferencia_segundos": 9,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 24843,
-  "sombra": 24845,
-  "comunes": 24843,
+  "informado": 25024,
+  "sombra": 25025,
+  "comunes": 25024,
   "solo_informado": 0,
-  "solo_sombra": 2,
-  "comunes_con_diferencias": 223,
-  "afectadas_pct": 0.91
+  "solo_sombra": 1,
+  "comunes_con_diferencias": 222,
+  "afectadas_pct": 0.89
  },
  "campos_distintos": {
   "home_mejor_pos": 141,
@@ -20,53 +20,52 @@
   "titulo_de": 10,
   "bajada": 9,
   "fecha": 4,
-  "titulos_anteriores": 4,
+  "titulos_anteriores": 3,
   "palabras_clave": 3,
-  "titulo": 2,
-  "motivo": 1
+  "motivo": 1,
+  "titulo": 1
  },
  "errores_de_fuentes": {
-  "informado": 1,
+  "informado": 0,
   "sombra": 0
  },
  "por_diario": {
   "ambito": {
-   "informado": 2099,
-   "sombra": 2099
+   "informado": 2117,
+   "sombra": 2117
   },
   "clarin": {
-   "informado": 3671,
-   "sombra": 3671
+   "informado": 3692,
+   "sombra": 3692
   },
   "cronista": {
-   "informado": 2054,
-   "sombra": 2054
+   "informado": 2081,
+   "sombra": 2081
   },
   "infobae": {
-   "informado": 3102,
-   "sombra": 3103,
-   "solo_sombra": 1
+   "informado": 3121,
+   "sombra": 3121
   },
   "lanacion": {
-   "informado": 4844,
-   "sombra": 4844
+   "informado": 4878,
+   "sombra": 4878
   },
   "ole": {
-   "informado": 2449,
-   "sombra": 2449
+   "informado": 2468,
+   "sombra": 2468
   },
   "pagina12": {
-   "informado": 2804,
-   "sombra": 2805,
+   "informado": 2820,
+   "sombra": 2821,
    "solo_sombra": 1
   },
   "perfil": {
-   "informado": 2902,
-   "sombra": 2902
+   "informado": 2925,
+   "sombra": 2925
   },
   "popular": {
-   "informado": 918,
-   "sombra": 918
+   "informado": 922,
+   "sombra": 922
   }
  },
  "ejemplos_solo_informado": [],
@@ -75,11 +74,6 @@
    "dia": "2026-12-09",
    "id": "8f7aac2ddf6b",
    "titulo": "Matan a tiros al alcalde de una ciudad brasileña que afrontaba un juicio político"
-  },
-  {
-   "dia": "2026-12-11",
-   "id": "c9340417ede1",
-   "titulo": "Una asociación civil de Mendoza se presentó ante la Justicia para limitar el uso de redes sociales e"
   }
  ],
  "ejemplos": [
