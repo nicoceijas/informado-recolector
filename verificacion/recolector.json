@@ -1,17 +1,17 @@
 {
- "verificado": "2026-12-11T15:23:36+00:00",
- "informado_inicio": "2026-12-11T15:20:04+00:00",
- "sombra_inicio": "2026-12-11T15:20:13+00:00",
- "diferencia_segundos": 9,
+ "verificado": "2026-12-11T15:47:14+00:00",
+ "informado_inicio": "2026-12-11T15:45:26+00:00",
+ "sombra_inicio": "2026-12-11T15:45:31+00:00",
+ "diferencia_segundos": 5,
  "estado": "diferencias menores",
  "notas": {
-  "informado": 25024,
-  "sombra": 25025,
-  "comunes": 25024,
+  "informado": 25059,
+  "sombra": 25062,
+  "comunes": 25059,
   "solo_informado": 0,
-  "solo_sombra": 1,
+  "solo_sombra": 3,
   "comunes_con_diferencias": 222,
-  "afectadas_pct": 0.89
+  "afectadas_pct": 0.9
  },
  "campos_distintos": {
   "home_mejor_pos": 141,
@@ -31,41 +31,43 @@
  },
  "por_diario": {
   "ambito": {
-   "informado": 2117,
-   "sombra": 2117
+   "informado": 2121,
+   "sombra": 2121
   },
   "clarin": {
-   "informado": 3692,
-   "sombra": 3692
+   "informado": 3700,
+   "sombra": 3700
   },
   "cronista": {
-   "informado": 2081,
-   "sombra": 2081
+   "informado": 2089,
+   "sombra": 2089
   },
   "infobae": {
-   "informado": 3121,
-   "sombra": 3121
+   "informado": 3125,
+   "sombra": 3126,
+   "solo_sombra": 1
   },
   "lanacion": {
-   "informado": 4878,
-   "sombra": 4878
+   "informado": 4881,
+   "sombra": 4881
   },
   "ole": {
-   "informado": 2468,
-   "sombra": 2468
+   "informado": 2472,
+   "sombra": 2472
   },
   "pagina12": {
-   "informado": 2820,
-   "sombra": 2821,
+   "informado": 2823,
+   "sombra": 2824,
    "solo_sombra": 1
   },
   "perfil": {
    "informado": 2925,
-   "sombra": 2925
+   "sombra": 2926,
+   "solo_sombra": 1
   },
   "popular": {
-   "informado": 922,
-   "sombra": 922
+   "informado": 923,
+   "sombra": 923
   }
  },
  "ejemplos_solo_informado": [],
@@ -74,6 +76,16 @@
    "dia": "2026-12-09",
    "id": "8f7aac2ddf6b",
    "titulo": "Matan a tiros al alcalde de una ciudad brasileña que afrontaba un juicio político"
+  },
+  {
+   "dia": "2026-12-11",
+   "id": "c564ad6f3950",
+   "titulo": "La AU Illia cerrará parcialmente durante este fin de semana por obras en el Anillo Pampa"
+  },
+  {
+   "dia": "2026-12-11",
+   "id": "efe4454e8fe8",
+   "titulo": "Arruabarrena definió más salidas en Boca: qué jugadores no serán tenidos en cuenta"
   }
  ],
  "ejemplos": [
