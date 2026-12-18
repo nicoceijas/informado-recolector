@@ -1,8 +1,8 @@
 {
- "inicio": "2026-12-18T11:59:31+00:00",
+ "inicio": "2026-12-18T12:09:46+00:00",
  "fuentes": {
   "clarin/home": {
-   "enlaces": 114
+   "enlaces": 115
   },
   "clarin/rss:politica": {
    "leidas": 10,
@@ -54,20 +54,20 @@
    "viejas": 0
   },
   "clarin/sitemap:sitemap": {
-   "leidas": 896,
-   "nuevas": 4,
-   "actualizadas": 1,
-   "excluidas": 442,
+   "leidas": 900,
+   "nuevas": 2,
+   "actualizadas": 0,
+   "excluidas": 446,
    "viejas": 0
   },
   "lanacion/home": {
    "enlaces": 138
   },
   "lanacion/rss:ultimo": {
-   "leidas": 81,
-   "nuevas": 13,
-   "actualizadas": 0,
-   "excluidas": 38,
+   "leidas": 85,
+   "nuevas": 16,
+   "actualizadas": 7,
+   "excluidas": 33,
    "viejas": 0
   },
   "lanacion/rss:politica": {
@@ -79,8 +79,8 @@
   },
   "lanacion/rss:economia": {
    "leidas": 99,
-   "nuevas": 6,
-   "actualizadas": 8,
+   "nuevas": 0,
+   "actualizadas": 7,
    "excluidas": 3,
    "viejas": 0
   },
@@ -94,22 +94,22 @@
   "lanacion/rss:sociedad": {
    "leidas": 74,
    "nuevas": 0,
-   "actualizadas": 4,
+   "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "lanacion/rss:deportes": {
-   "leidas": 61,
+   "leidas": 60,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 0,
    "viejas": 4
   },
   "lanacion/sitemap:sitemap": {
    "leidas": 1000,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 1,
-   "excluidas": 655,
+   "excluidas": 656,
    "viejas": 37
   },
   "pagina12/home": {
@@ -117,7 +117,7 @@
   },
   "pagina12/rss:ultimo": {
    "leidas": 25,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 1,
    "viejas": 1
@@ -125,30 +125,30 @@
   "pagina12/sitemap:sitemap": {
    "leidas": 100,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 1,
    "viejas": 0
   },
   "infobae/home": {
-   "enlaces": 96
+   "enlaces": 95
   },
   "infobae/rss:politica": {
    "leidas": 100,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "infobae/rss:economia": {
    "leidas": 100,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "infobae/rss:mundo": {
    "leidas": 100,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 73,
    "viejas": 0
@@ -156,7 +156,7 @@
   "infobae/rss:sociedad": {
    "leidas": 100,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 1,
    "viejas": 0
   },
@@ -172,53 +172,53 @@
   },
   "ambito/rss:ultimo": {
    "leidas": 20,
-   "nuevas": 5,
-   "actualizadas": 1,
+   "nuevas": 0,
+   "actualizadas": 0,
    "excluidas": 1,
    "viejas": 0
   },
   "ambito/rss:politica": {
    "leidas": 20,
-   "nuevas": 0,
-   "actualizadas": 4,
+   "nuevas": 1,
+   "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "ambito/rss:economia": {
    "leidas": 20,
-   "nuevas": 1,
-   "actualizadas": 1,
+   "nuevas": 0,
+   "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "ambito/rss:mundo": {
    "leidas": 20,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 0,
    "viejas": 0
   },
   "ambito/rss:finanzas": {
    "leidas": 20,
-   "nuevas": 0,
+   "nuevas": 1,
    "actualizadas": 0,
    "excluidas": 2,
    "viejas": 0
   },
   "ambito/sitemap:sitemap": {
-   "leidas": 389,
-   "nuevas": 0,
-   "actualizadas": 7,
-   "excluidas": 50,
+   "leidas": 394,
+   "nuevas": 2,
+   "actualizadas": 2,
+   "excluidas": 51,
    "viejas": 36
   },
   "perfil/home": {
-   "enlaces": 119
+   "enlaces": 120
   },
   "perfil/rss:ultimo": {
    "leidas": 50,
-   "nuevas": 2,
-   "actualizadas": 2,
+   "nuevas": 1,
+   "actualizadas": 0,
    "excluidas": 17,
    "viejas": 0
   },
@@ -230,34 +230,34 @@
    "viejas": 0
   },
   "perfil/sitemap:sitemap": {
-   "leidas": 631,
+   "leidas": 619,
    "nuevas": 1,
-   "actualizadas": 2,
-   "excluidas": 294,
+   "actualizadas": 1,
+   "excluidas": 286,
    "viejas": 0
   },
   "cronista/home": {
-   "enlaces": 69
+   "enlaces": 68
   },
   "cronista/rss:ultimo": {
    "leidas": 100,
-   "nuevas": 3,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 3,
    "viejas": 3
   },
   "cronista/rss:economia_politica": {
-   "leidas": 64,
+   "leidas": 65,
    "nuevas": 0,
-   "actualizadas": 2,
+   "actualizadas": 1,
    "excluidas": 0,
    "viejas": 1
   },
   "cronista/sitemap:sitemap": {
-   "leidas": 58,
-   "nuevas": 4,
-   "actualizadas": 2,
-   "excluidas": 22,
+   "leidas": 66,
+   "nuevas": 3,
+   "actualizadas": 1,
+   "excluidas": 26,
    "viejas": 0
   },
   "ole/home": {
@@ -265,8 +265,8 @@
   },
   "ole/rss:ultimo": {
    "leidas": 10,
-   "nuevas": 1,
-   "actualizadas": 0,
+   "nuevas": 0,
+   "actualizadas": 1,
    "excluidas": 0,
    "viejas": 0
   },
@@ -278,10 +278,10 @@
    "viejas": 0
   },
   "ole/sitemap:sitemap": {
-   "leidas": 260,
-   "nuevas": 2,
-   "actualizadas": 1,
-   "excluidas": 17,
+   "leidas": 262,
+   "nuevas": 1,
+   "actualizadas": 0,
+   "excluidas": 18,
    "viejas": 0
   },
   "popular/home": {
@@ -311,28 +311,28 @@
  },
  "totales": {
   "por_diario_7d": {
-   "ole": 817,
-   "lanacion": 1614,
-   "perfil": 936,
+   "ole": 818,
+   "lanacion": 1630,
+   "perfil": 938,
    "infobae": 957,
    "popular": 264,
-   "clarin": 1263,
+   "clarin": 1265,
    "pagina12": 1032,
-   "ambito": 692,
-   "cronista": 825
+   "ambito": 696,
+   "cronista": 828
   },
   "por_tema_7d": {
-   "futbol": 1107,
-   "otros": 3075,
-   "politica": 1337,
+   "futbol": 1109,
+   "otros": 3090,
+   "politica": 1338,
    "internacionales": 946,
-   "sindicales": 134,
-   "economia": 1566,
+   "sindicales": 135,
+   "economia": 1575,
    "ciudad": 235
   },
   "errores": 0
  },
  "reclasificadas": 0,
  "descartadas": 0,
- "fin": "2026-12-18T12:00:33+00:00"
+ "fin": "2026-12-18T12:10:45+00:00"
 }
