@@ -1,4 +1,984 @@
 {
+"b8398fe1d1c2": {
+"id": "b8398fe1d1c2",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/seguridad/allanan-un-local-comercial-en-avellaneda-por-el-presunto-intento-de-atentado-contra-ypf-nid22122026/",
+"titulo": "Allanaron un local comercial en Avellaneda por los explosivos que encontraron en el edificio de YPF",
+"bajada": "El operativo se realizó en el marco de la investigación por el paquete bomba dirigido a Horacio Marín; una persona fue detenida",
+"fecha": "2026-12-23T03:42:22+00:00",
+"seccion": "seguridad",
+"palabras_clave": [
+"Seguridad"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "seccion:seguridad",
+"home_mejor_pos": 14
+},
+"e38a65a82f54": {
+"id": "e38a65a82f54",
+"diario": "infobae",
+"url": "https://www.infobae.com/cultura/2026/12/23/el-musicologo-que-desafio-a-su-profesor-rescato-a-chaikovski-y-refuto-el-mito-de-la-musica-rusa/",
+"titulo": "El musicólogo que desafió a su profesor, rescató a Chaikovski y refutó el mito de la música rusa",
+"bajada": "Richard Taruskin tardó décadas en refutar una idea escuchada en la universidad. Su respuesta fue un libro monumental que llega al español por primera vez, casi treinta años después de su publicación original",
+"fecha": "2026-12-23T03:30:00+00:00",
+"seccion": "cultura",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "seccion:cultura"
+},
+"6a5fbe2f58cd": {
+"id": "6a5fbe2f58cd",
+"diario": "clarin",
+"url": "https://www.clarin.com/internacional/maria-hurtado-atleta-retirada-lugo-recuerda-atletismo-marco-vida-mejor-hice-vida-despues-madre-practicado-atletismo_0_KWag9UOUuu.html",
+"titulo": "María Hurtado, atleta retirada de Lugo, recuerda por qué el atletismo marcó su vida: \"Lo mejor que hice en la vida, después de ser madre, es haber practicado atletismo\"",
+"bajada": "",
+"fecha": "2026-12-23T03:29:41+00:00",
+"seccion": "internacional",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "seccion:internacional"
+},
+"51c2070173f5": {
+"id": "51c2070173f5",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/masventas-la-bancaria-exige-el-pago-de-salarios-y-una-respuesta-por-los-91-puestos-de-trabajo/",
+"titulo": "Masventas: La Bancaria exige el pago de salarios y una respuesta por los 91 puestos de trabajo",
+"bajada": "En la audiencia en la Secretaría de Trabajo de la Nación, el gremio reclamó precisiones inmediatas sobre los haberes de diciembre, el desbloqueo de las cuentas de los empleados y la continuidad laboral.",
+"fecha": "2026-12-23T03:23:14+00:00",
+"seccion": "",
+"palabras_clave": [
+"la bancaria",
+"Empleo"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"80fe2783fbe3": {
+"id": "80fe2783fbe3",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/sadir-lanzo-su-reeleccion-con-un-mensaje-de-autonomia-politica/",
+"titulo": "Sadir lanzó su reelección con un mensaje de “autonomía política”",
+"bajada": "A través de un video de tono moderado, el gobernador respondió a las críticas de Gerardo Morales por la supuesta y dejó entrever que no disputará la interna partidaria. Mientras corre el plazo del 28 de diciembre para el reordenamiento…",
+"fecha": "2026-12-23T03:22:19+00:00",
+"seccion": "",
+"palabras_clave": [
+"Jujuy",
+"política",
+"Elecciones",
+"Gerardo Morales"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:2"
+},
+"52665a65e04c": {
+"id": "52665a65e04c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/amplian-la-imputacion-para-un-hombre-por-la-difusion-de-imagenes-intimas-falsas-generadas-con-ia/",
+"titulo": "Amplían la imputación para un hombre por la difusión de imágenes íntimas falsas generadas con IA",
+"bajada": "La investigación se inició a partir de las denuncias de once mujeres luego de advertir la publicación de imágenes manipuladas digitalmente en un sitio web de contenido sexual.",
+"fecha": "2026-12-23T03:21:58+00:00",
+"seccion": "",
+"palabras_clave": [
+"violencia digital",
+"Inteligencia artificial"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"c45fd2cb1032": {
+"id": "c45fd2cb1032",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/alpine-anunciara-el-nuevo-diseno-de-su-a527-en-milan/",
+"titulo": "Alpine anunciará el nuevo diseño de su A527 en Milán",
+"bajada": "",
+"fecha": "2026-12-23T03:19:03+00:00",
+"seccion": "",
+"palabras_clave": [
+"Automovilismo",
+"Franco Colapinto",
+"Fórmula 1",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"3b68f14bb7c1": {
+"id": "3b68f14bb7c1",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/premios-olimpia-2026-paredes-gano-el-oro-y-messi-se-llevo-el-de-plata/",
+"titulo": "Premios Olimpia 2026: Paredes ganó el oro y Messi se llevó el de plata en fútbol",
+"bajada": "",
+"fecha": "2026-12-23T03:19:02+00:00",
+"seccion": "",
+"palabras_clave": [
+"Franco Colapinto",
+"Leandro Paredes",
+"Lionel Messi",
+"Lionel Scaloni",
+"Juan Román Riquelme",
+"Las Leonas",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "futbol",
+"motivo": "palabras:1",
+"home_mejor_pos": 45
+},
+"37589da190e7": {
+"id": "37589da190e7",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/andrea-castelli-y-el-desafio-de-desbordar-los-limites/",
+"titulo": "Andrea Castelli y el desafío de desbordar los límites",
+"bajada": "",
+"fecha": "2026-12-23T03:19:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 54
+},
+"d20af88fc1be": {
+"id": "d20af88fc1be",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/con-fechas-a-consignar-se-sorteo-el-fixture-de-la-copa-argentina/",
+"titulo": "Con fechas a consignar, se sorteó el fixture de la Copa Argentina",
+"bajada": "",
+"fecha": "2026-12-23T03:18:59+00:00",
+"seccion": "",
+"palabras_clave": [
+"Fútbol",
+"Copa Argentina",
+"Sorteo",
+"AFA",
+"Claudio \"Chiqui\" Tapia",
+"Boca",
+"River",
+"Racing",
+"Independiente",
+"San Lorenzo",
+"Huracán",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "futbol",
+"motivo": "palabras:1"
+},
+"7a8316659848": {
+"id": "7a8316659848",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/al-menos-23-muertos-por-nueva-avalancha-de-lodo-en-peru-por-lluvias/",
+"titulo": "Al menos 23 muertos por nueva avalancha de lodo en Perú por lluvias",
+"bajada": "",
+"fecha": "2026-12-23T03:18:58+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 36
+},
+"6af380a60f50": {
+"id": "6af380a60f50",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/que-esperan-los-empresarios-para-el-verano/",
+"titulo": "Qué esperan los empresarios para el verano",
+"bajada": "",
+"fecha": "2026-12-23T03:18:57+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 29
+},
+"648bec965f1b": {
+"id": "648bec965f1b",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-corte-dejo-firmes-fallos-sobre-cuotas/",
+"titulo": "La Corte dejó firmes fallos sobre cuotas",
+"bajada": "",
+"fecha": "2026-12-23T03:18:56+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 27
+},
+"e8747413828f": {
+"id": "e8747413828f",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/se-sorteo-el-fixture-de-los-apertura-y-clausura-2027-con-la-vuelta-del-todos-contra-todos/",
+"titulo": "Se sorteó el fixture de los Apertura y Clausura 2027, con la vuelta del todos contra todos",
+"bajada": "",
+"fecha": "2026-12-23T03:18:55+00:00",
+"seccion": "",
+"palabras_clave": [
+"AFA",
+"Fútbol Argentino",
+"Fútbol",
+"Boca Juniors",
+"River Plate",
+"Torneo Apertura",
+"Torneo Clausura",
+"Liga Profesional",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "futbol",
+"motivo": "palabras:2",
+"home_mejor_pos": 44
+},
+"c02ed2fcdc49": {
+"id": "c02ed2fcdc49",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/sheinbaum-considero-una-violacion-de-derechos-humanos-la-muerte-de-otro-mexicano-custodiado-por-el-ice/",
+"titulo": "Sheinbaum consideró una “violación de derechos humanos” la muerte de otro mexicano custodiado por el ICE",
+"bajada": "",
+"fecha": "2026-12-23T03:18:54+00:00",
+"seccion": "",
+"palabras_clave": [
+"México",
+"Claudia Sheinbaum",
+"Estados Unidos",
+"inmigracion",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2",
+"home_mejor_pos": 39
+},
+"6870a885d59d": {
+"id": "6870a885d59d",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-marquesa-portena-que-presidira-el-congreso-espanol/",
+"titulo": "La marquesa porteña y referente ultra del PP que presidirá el Congreso español",
+"bajada": "",
+"fecha": "2026-12-23T03:18:53+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 40
+},
+"441f13c2867a": {
+"id": "441f13c2867a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/china-acusa-a-eeuu-de-restringir-visados-para-frenar-su-influencia-en-latinoamerica/",
+"titulo": "China acusa a EE.UU. de restringir visados para frenar su influencia en Latinoamérica",
+"bajada": "",
+"fecha": "2026-12-23T03:18:52+00:00",
+"seccion": "",
+"palabras_clave": [
+"China",
+"Estados Unidos",
+"América latina",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:3"
+},
+"abe3914fbd1f": {
+"id": "abe3914fbd1f",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-primera-nacional-tambien-definio-su-calendario-2027/",
+"titulo": "La Primera Nacional también definió su calendario 2027",
+"bajada": "",
+"fecha": "2026-12-23T03:18:51+00:00",
+"seccion": "",
+"palabras_clave": [
+"Fútbol Argentino",
+"Primera Nacional",
+"Fixture",
+"Atlanta",
+"Ferro",
+"Chacarita",
+"Colón de Santa Fe",
+"Aldosivi de Mar del Plata",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"11166cad63ed": {
+"id": "11166cad63ed",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-seleccion-jugara-amistosos-en-china-el-ano-que-viene/",
+"titulo": "La Selección jugará amistosos en China el año que viene",
+"bajada": "",
+"fecha": "2026-12-23T03:18:48+00:00",
+"seccion": "",
+"palabras_clave": [
+"Selección Argentina",
+"China",
+"Amistoso Internacional",
+"Fútbol",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2"
+},
+"2c68d497a121": {
+"id": "2c68d497a121",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/maradona-muerte-evitable-y-condenas-ineditas/",
+"titulo": "Maradona: muerte evitable y condenas inéditas",
+"bajada": "",
+"fecha": "2026-12-23T03:18:47+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 2,
+"home_top10_corridas": 1
+},
+"c99e66b95436": {
+"id": "c99e66b95436",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/es-un-paso-mas-para-que-pueda-descansar-en-paz/",
+"titulo": "“Es un paso más para que pueda descansar en paz”",
+"bajada": "",
+"fecha": "2026-12-23T03:18:47+00:00",
+"seccion": "",
+"palabras_clave": [
+"Diego Maradona",
+"Edición Impresa",
+"Video"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 7,
+"home_top10_corridas": 1
+},
+"76713e5e84cb": {
+"id": "76713e5e84cb",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/eeuu-realiza-ejercicios-militares-cerca-de-cuba-en-pleno-aumento-de-la-tension/",
+"titulo": "EE.UU. realiza ejercicios militares cerca de Cuba en pleno aumento de la tensión",
+"bajada": "",
+"fecha": "2026-12-23T03:18:46+00:00",
+"seccion": "",
+"palabras_clave": [
+"Estados Unidos",
+"Cuba",
+"militares",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 38
+},
+"44281de874f3": {
+"id": "44281de874f3",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/lazio-conquisto-la-supercopa-de-italia-ante-el-inter-de-milan/",
+"titulo": "Lazio conquistó la Supercopa de Italia ante el Inter de Milán",
+"bajada": "",
+"fecha": "2026-12-23T03:18:42+00:00",
+"seccion": "",
+"palabras_clave": [
+"Fútbol",
+"Copa Italia",
+"Final",
+"Lazio",
+"campeón",
+"Inter",
+"Lautaro Martínez",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2"
+},
+"ccb526e42d9e": {
+"id": "ccb526e42d9e",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-corte-fallo-contra-gildo-insfran-y-le-impidio-competir-por-un-nuevo-mandato-en-formosa/",
+"titulo": "La Corte falló contra Insfrán y le impidió competir por un nuevo mandato en Formosa",
+"bajada": "",
+"fecha": "2026-12-23T03:18:41+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 13
+},
+"abb73eebda7a": {
+"id": "abb73eebda7a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/el-consumo-muerto-en-los-hiper-y-los-barrios/",
+"titulo": "El consumo, muerto en los híper y los barrios",
+"bajada": "",
+"fecha": "2026-12-23T03:18:41+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 12
+},
+"5aa8a3faf676": {
+"id": "5aa8a3faf676",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-ia-analiza-la-voz-de-los-pilotos-para-detectar-signos-de-fatiga/",
+"titulo": "La IA analiza la voz de los pilotos para detectar signos de fatiga",
+"bajada": "",
+"fecha": "2026-12-23T03:18:37+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"c4e526cdae3e": {
+"id": "c4e526cdae3e",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/la-economia-sigue-planchada/",
+"titulo": "La economía sigue planchada",
+"bajada": "",
+"fecha": "2026-12-23T03:18:36+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 34
+},
+"29d5f10f9942": {
+"id": "29d5f10f9942",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/un-largo-camino-siempre-juntos/",
+"titulo": "Un largo camino, siempre juntos",
+"bajada": "",
+"fecha": "2026-12-23T03:18:36+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 28
+},
+"201041c19f87": {
+"id": "201041c19f87",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/rating-cuanto-midio-la-ultima-noche-de-mirtha/",
+"titulo": "Rating: ¿cuánto midió la última “Noche de Mirtha”?",
+"bajada": "",
+"fecha": "2026-12-23T03:18:35+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"26f1a0a5c432": {
+"id": "26f1a0a5c432",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/antonio-dal-masetto-la-importancia-de-observar-y-escuchar/",
+"titulo": "Antonio Dal Masetto, la importancia de observar y escuchar",
+"bajada": "",
+"fecha": "2026-12-23T03:18:34+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"0b5037350459": {
+"id": "0b5037350459",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/yanina-vidal-falta-hablar-de-la-racialidad/",
+"titulo": "Yanina Vidal: “Falta hablar de la racialidad”",
+"bajada": "",
+"fecha": "2026-12-23T03:18:33+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 53
+},
+"2e28c6f89d11": {
+"id": "2e28c6f89d11",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/andres-calamaro-anuncio-el-inicio-de-su-bien-servido-gira-2027/",
+"titulo": "Andrés Calamaro anunció el inicio de su “Bien Servido Gira 2027″",
+"bajada": "",
+"fecha": "2026-12-23T03:18:30+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
+"667a346fbf84": {
+"id": "667a346fbf84",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/en-su-primer-encuentro-trump-y-eisenkot-hablaron-sobre-gaza-e-iran/",
+"titulo": "En su primer encuentro, Trump y Eisenkot hablaron sobre Gaza e Irán",
+"bajada": "",
+"fecha": "2026-12-23T03:18:29+00:00",
+"seccion": "",
+"palabras_clave": [
+"Estados Unidos",
+"Israel",
+"Donald Trump",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:5",
+"home_mejor_pos": 42
+},
+"f49e20857fc6": {
+"id": "f49e20857fc6",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-ia-acelera-y-los-matematicos-se-quedan-sin-enigmas-que-resolver/",
+"titulo": "La IA acelera y los matemáticos se quedan sin enigmas que resolver",
+"bajada": "",
+"fecha": "2026-12-23T03:18:28+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 41
+},
+"8232b1c89631": {
+"id": "8232b1c89631",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/los-tres-policias-que-reprimieron-a-las-madres-pidieron-perdon-y-deberan-reparar-el-dano/",
+"titulo": "Los tres policías que reprimieron a las Madres pidieron perdón y deberán reparar el daño",
+"bajada": "",
+"fecha": "2026-12-23T03:18:25+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 17
+},
+"14b2c5568ab4": {
+"id": "14b2c5568ab4",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/boletin-oficial-el-gobierno-le-otorgo-un-beneficio-impositivo-a-river/",
+"titulo": "Boletín Oficial: el Gobierno le tiró un centro impositivo a River",
+"bajada": "",
+"fecha": "2026-12-23T03:18:24+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa",
+"River Plate",
+"Fútbol",
+"Estadio Monumental",
+"Embajada de Estados Unidos",
+"Javier Milei"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 43
+},
+"a7dad6cc784c": {
+"id": "a7dad6cc784c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/adorni-y-su-esposa-fueron-imputados-por-evasion-tributaria/",
+"titulo": "Adorni y su esposa fueron imputados por evasión tributaria",
+"bajada": "",
+"fecha": "2026-12-23T03:18:16+00:00",
+"seccion": "",
+"palabras_clave": [
+"Manuel Adorni",
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 4,
+"home_top10_corridas": 1
+},
+"2cf35bdce882": {
+"id": "2cf35bdce882",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/fernando-espinoza-el-cooperativismo-tiene-que-ser-protagonista-de-la-argentina-post-milei/",
+"titulo": "Fernando Espinoza: “El cooperativismo es el futuro”",
+"bajada": "",
+"fecha": "2026-12-23T03:18:13+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 33
+},
+"3eae843e39d1": {
+"id": "3eae843e39d1",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/revocan-la-libertad-condicional-de-losito-el-represor-que-fue-homenajeado-en-el-senado-y-en-un-cuartel/",
+"titulo": "Revocan la libertad condicional de Losito, el represor que fue homenajeado en el Senado y en un cuartel",
+"bajada": "",
+"fecha": "2026-12-23T03:18:12+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": true,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 16
+},
+"3ebd2213b392": {
+"id": "3ebd2213b392",
+"diario": "cronista",
+"url": "https://www.cronista.com/uruguay/foica-anuncia-dos-paros-de-24-horas-en-la-industria-carnica/",
+"titulo": "Foica anuncia dos paros de 24 horas en la industria cárnica",
+"bajada": "",
+"fecha": "2026-12-23T03:17:20+00:00",
+"seccion": "uruguay",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"cronista/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 56
+},
+"7fa45edd0c07": {
+"id": "7fa45edd0c07",
+"diario": "perfil",
+"url": "https://www.perfil.com/deportes/la-afa-firmo-un-acuerdo-para-que-la-seleccion-argentina-dispute-tres-amistosos-en-asia-ak2FB3k8ldvP",
+"titulo": "La AFA firmó un acuerdo para que la Selección Argentina dispute tres amistosos en Asia: cuándo podrían jugarse los partidos",
+"bajada": "Luego de dos giras frustradas en 2024 y este año, la AFA cerró un nuevo acuerdo para expandir la marca de la Selección en China y otros países asiáticos, a la espera del aval definitivo de la FIFA. Leer más",
+"fecha": "2026-12-23T03:15:53+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "futbol",
+"motivo": "seccion:deportes+palabras:afa,seleccion argentina"
+},
+"ba3ff606981b": {
+"id": "ba3ff606981b",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/revista-lugares/hace-dos-siglos-46-alumnas-inauguraron-la-primera-escuela-publica-de-ninas-de-buenos-aires-nid23122026/",
+"titulo": "Hace dos siglos, 46 alumnas inauguraron la primera escuela pública de niñas de Buenos Aires",
+"bajada": "Mariquita Sánchez, además de ser una activa figura femenina de la gesta revolucionaria de mayo de 1810, integró la trascendente Sociedad de Beneficencia, desde donde gestó la fundación y puesta en marcha del inaugural establecimiento educativo para infantas",
+"fecha": "2026-12-23T03:15:00+00:00",
+"seccion": "revista-lugares",
+"palabras_clave": [
+"Revista Lugares"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias"
+},
 "646eca20011e": {
 "id": "646eca20011e",
 "diario": "cronista",
@@ -14,9 +994,53 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
+},
+"d82aef40bd65": {
+"id": "d82aef40bd65",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/editoriales/el-valor-del-merito-nid23122026/",
+"titulo": "El valor del mérito",
+"bajada": "La selección de buenos jueces es una obligación constitucional y no una concesión que la dirigencia tenga que hacerle a la sociedad",
+"fecha": "2026-12-23T03:10:00+00:00",
+"seccion": "editoriales",
+"palabras_clave": [
+"Editoriales"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 64
+},
+"8243078e7994": {
+"id": "8243078e7994",
+"diario": "lanacion",
+"url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
+"titulo": "El Presidente dijo que la economía seguirá su curso “desinflacionario”",
+"bajada": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+"fecha": "2026-12-23T03:09:13+00:00",
+"seccion": "politica",
+"palabras_clave": [
+"Política"
+],
+"edicion_impresa": false,
+"fuentes": [
+"lanacion/rss:ultimo",
+"lanacion/rss:politica"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "seccion:politica"
 },
 "c121cb896902": {
 "id": "c121cb896902",
@@ -33,7 +1057,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -42,7 +1066,7 @@
 "diario": "pagina12",
 "url": "https://www.pagina12.com.ar/2026/12/22/la-empresa-de-lobos-y-menores/",
 "titulo": "“La empresa” de lobos y menores",
-"bajada": "",
+"bajada": "Manejaba puntos de venta de drogas, estafaba a comercios, administraba autos de Uber y Didi, convertía oro en dinero y revendía entradas para los partidos de Central",
 "fecha": "2026-12-23T03:08:00+00:00",
 "seccion": "",
 "palabras_clave": [
@@ -52,11 +1076,12 @@
 ],
 "edicion_impresa": false,
 "fuentes": [
-"pagina12/sitemap:sitemap"
+"pagina12/sitemap:sitemap",
+"pagina12/rss:ultimo"
 ],
-"titulo_de": "sitemap",
+"titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -78,7 +1103,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 75
@@ -101,7 +1126,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 18
@@ -125,7 +1150,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "politica",
 "motivo": "palabras:1"
 },
@@ -146,9 +1171,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
-"motivo": "seccion:opinion"
+"motivo": "seccion:opinion",
+"home_mejor_pos": 62
 },
 "5e04856cbbc0": {
 "id": "5e04856cbbc0",
@@ -167,10 +1193,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
-"home_mejor_pos": 78
+"home_mejor_pos": 65
 },
 "c57dfaa77fd3": {
 "id": "c57dfaa77fd3",
@@ -190,7 +1216,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -211,9 +1237,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
-"motivo": "seccion:opinion"
+"motivo": "seccion:opinion",
+"home_mejor_pos": 61
 },
 "d982c6a409c2": {
 "id": "d982c6a409c2",
@@ -233,7 +1260,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -255,9 +1282,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 50
 },
 "3e5470f05c0d": {
 "id": "3e5470f05c0d",
@@ -278,7 +1306,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1"
 },
@@ -301,7 +1329,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -323,9 +1351,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
-"motivo": "sin_coincidencias"
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 52
 },
 "62f28771dfa6": {
 "id": "62f28771dfa6",
@@ -338,11 +1367,12 @@
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"clarin/sitemap:sitemap"
+"clarin/sitemap:sitemap",
+"clarin/rss:ultimo"
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -359,11 +1389,12 @@
 ],
 "edicion_impresa": false,
 "fuentes": [
-"lanacion/rss:ultimo"
+"lanacion/rss:ultimo",
+"lanacion/rss:deportes"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -385,7 +1416,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 74
@@ -407,7 +1438,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas",
 "home_mejor_pos": 123
@@ -429,7 +1460,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas",
 "home_mejor_pos": 122
@@ -449,7 +1480,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 57
@@ -469,10 +1500,314 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 58
+},
+"078eac998ead": {
+"id": "078eac998ead",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/por-ahora-la-argentina-sigue-siendo-un-pais-soberano/",
+"titulo": "Por ahora, la Argentina sigue siendo un país soberano",
+"bajada": "A pesar de las presiones de Peter Lamelas, el Gobierno no consiguió quórum para tratar el acuerdo impulsado por Trump. El rol de los gobernadores y la interna libertaria.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa",
+"Diario"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:1",
+"home_mejor_pos": 1,
+"home_top10_corridas": 1
+},
+"e35e9fb0a505": {
+"id": "e35e9fb0a505",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/trump-invito-a-milei-al-escudo-de-las-americas-pero-pegaria-el-faltazo/",
+"titulo": "Trump invitó a Milei al “Escudo de las Américas” pero pegaría el faltazo",
+"bajada": "Los mandatarios de la derecha regional se reunirán en Mar-a-Lago. Al momento, Milei no confirmó asistencia.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:2",
+"home_mejor_pos": 11
+},
+"1b80b6d79ec7": {
+"id": "1b80b6d79ec7",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/la-deuda-externa-no-da-respiro/",
+"titulo": "La deuda externa no da respiro",
+"bajada": "Alcanzó 330.147 millones de dólares en el tercer trimestre, según el Indec. El peso sobre el PBI subió al 42,5 por ciento.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "economia",
+"motivo": "palabras:2",
+"home_mejor_pos": 25
+},
+"d81c89fe14df": {
+"id": "d81c89fe14df",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/el-riesgo-pais-volvio-al-alza/",
+"titulo": "El riesgo país volvió al alza",
+"bajada": "El riesgo país argentino interrumpió este martes la tendencia descendente de las últimas jornadas y se ubicó en 793 puntos básicos. El mercado financiero mostró señales de cautela luego del anuncio de la utilización de parte del swap de monedas…",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "economia",
+"motivo": "palabras:2",
+"home_mejor_pos": 26
+},
+"75075e9fd74f": {
+"id": "75075e9fd74f",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/el-amba-tuvo-28-mil-usuarios-sin-luz/",
+"titulo": "El AMBA tuvo 28 mil usuarios sin luz",
+"bajada": "Las interrupciones fueron en su mayoría por bajas de tensión. En CABA fueron afectados en especial, Liniers, Mataderos, floresta y Retiro.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Cortes de luz",
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "ciudad",
+"motivo": "palabras:amba,caba",
+"home_mejor_pos": 35
+},
+"0a53c04b4c94": {
+"id": "0a53c04b4c94",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/mexico-detuvieron-a-un-escritor-acusado-de-inspirar-un-asesinato-con-una-novela/",
+"titulo": "México: detuvieron a un escritor acusado de inspirar un asesinato con una novela",
+"bajada": "La presidenta de México, Claudia Sheinbaum , cuestionó la detención de un novelista acusado de haber inspirado con una de sus obras el asesinato de una joven y defendió la libertad de expresión . El caso desató una polémica política…",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "internacionales",
+"motivo": "palabras:2",
+"home_mejor_pos": 37
+},
+"d564da0652e5": {
+"id": "d564da0652e5",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/playa-giron-2/",
+"titulo": "Playa Girón 2",
+"bajada": "La victoria de la Revolución Cubana y el fracaso de los intentos de derrocar al Gobierno Revolucionario fueron siempre una piedra en el zapato para el imperialismo estadounidense.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 49
+},
+"3c6df2841539": {
+"id": "3c6df2841539",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/sin-autocritica-pero-con-muchas-justificaciones/",
+"titulo": "Sin autocrítica, pero con muchas justificaciones",
+"bajada": "En cadena nacional, el libertario culpó a la oposición y al conflicto en Medio Oriente por la situación económica. Pronósticos dudosos y los datos que refutan sus dichos.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 10,
+"home_top10_corridas": 1
+},
+"486e903a0fe6": {
+"id": "486e903a0fe6",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/pizza-sin-champagne-la-cena-de-fin-de-ano-de-milei-con-sus-legisladores/",
+"titulo": "Pizza sin champagne: La cena de fin de año de Milei con sus legisladores",
+"bajada": "El encuentro iba a ser en un restaurante de sushi de Villa Urquiza, pero terminó siendo en la quinta presidencial. Los aliados no fueron y los invitados dejaron sus celulares en la entrada. El Presidente no se sacó la campera…",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1",
+"home_mejor_pos": 14
+},
+"b5a50953b27a": {
+"id": "b5a50953b27a",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/22/banderazo-y-festejos-por-el-fracaso-libertario-en-el-senado/",
+"titulo": "Banderazo y festejos por el fracaso libertario en el Senado",
+"bajada": "La movilización celebró el freno al acuerdo con EE.UU., pero habrá alerta y movilización durante el verano para rechazar la ley.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:1"
+},
+"55d58a06730c": {
+"id": "55d58a06730c",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/el-regreso-del-negocio-privado/",
+"titulo": "El regreso del negocio privado",
+"bajada": "Veinte años después de la estatización que recuperó el servicio de manos de Suez, el gobierno de Javier Milei remató el 90 por ciento de AySA. La asamblea cerró el traspaso a Compañía Aguas del Plata S.A. (Capsa), el consorcio…",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "ciudad",
+"motivo": "palabras:aysa"
+},
+"3c3a223f04f5": {
+"id": "3c3a223f04f5",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/presupuesto-2027-aprobado-con-show-de-burlas-de-milei/",
+"titulo": "Presupuesto 2027 aprobado con show de burlas de Milei",
+"bajada": "Diputados también sancionó el plan de gastos oficialista para el próximo año y la ampliación del Régimen de Incentivo a las Grandes Inversiones (Súper RIGI), iniciativa que la oposición calificó como una “terrible entrega de soberanía”.",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa",
+"Video"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "politica",
+"motivo": "palabras:3",
+"home_mejor_pos": 9,
+"home_top10_corridas": 1
+},
+"550c9f23bdf2": {
+"id": "550c9f23bdf2",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/la-lupa-sobre-desmanejos-del-fmi-macri-y-caputo/",
+"titulo": "La lupa sobre desmanejos del FMI, Macri y Caputo",
+"bajada": "Desregulación, pérdida del crédito internacional y la ayuda del FMI. Préstamos y fuga. Pasajes de una historia no bien contada ni investigada, que todavía castiga a la economía argentina",
+"fecha": "2026-12-23T03:01:00+00:00",
+"seccion": "",
+"palabras_clave": [
+"Edición Impresa"
+],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/rss:ultimo",
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-23T03:45:06+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
+"tema": "economia",
+"motivo": "palabras:2",
+"home_mejor_pos": 3,
+"home_top10_corridas": 1
 },
 "e8d409cc5037": {
 "id": "e8d409cc5037",
@@ -492,7 +1827,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -515,7 +1850,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "ciudad",
 "motivo": "palabras:ciudad de buenos aires"
 },
@@ -537,7 +1872,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -559,10 +1894,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
-"home_mejor_pos": 138
+"home_mejor_pos": 125
 },
 "86c9889b85ca": {
 "id": "86c9889b85ca",
@@ -582,7 +1917,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -605,7 +1940,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:tecnologia"
 },
@@ -627,10 +1962,10 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:salud",
-"home_mejor_pos": 121
+"home_mejor_pos": 108
 },
 "fa5805443df8": {
 "id": "fa5805443df8",
@@ -650,7 +1985,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -674,9 +2009,10 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "politica",
-"motivo": "palabras:1"
+"motivo": "palabras:1",
+"home_mejor_pos": 15
 },
 "c331a1c2ca97": {
 "id": "c331a1c2ca97",
@@ -697,7 +2033,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -719,7 +2055,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios",
 "home_mejor_pos": 19
@@ -739,7 +2075,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-23T03:14:45+00:00",
-"visto_ultimo": "2026-12-23T03:14:45+00:00",
+"visto_ultimo": "2026-12-23T03:45:06+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 124
