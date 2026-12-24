@@ -1,4 +1,82 @@
 {
+"f4699b10b28e": {
+"id": "f4699b10b28e",
+"diario": "infobae",
+"url": "https://www.infobae.com/america/mundo/2026/12/24/taiwan-advirtio-sobre-el-hostigamiento-del-ejercito-chino-por-los-reiterados-ejercicios-militares-en-torno-a-la-isla/",
+"titulo": "Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios militares en torno a la isla",
+"bajada": "El Ministerio de Defensa taiwanés reportó que China realizó más de 30 salidas aéreas durante dos operaciones y detectó cazas, aviones de reconocimiento electrónico y alerta temprana, además de vehículos aéreos no tripulados",
+"fecha": "2026-12-24T03:48:10+00:00",
+"seccion": "america",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:mundo"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-24T03:52:20+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
+"tema": "internacionales",
+"motivo": "seccion:america"
+},
+"cc9971704f8b": {
+"id": "cc9971704f8b",
+"diario": "clarin",
+"url": "https://www.clarin.com/politica/haganse-cargo-indignacion-reclamo-gustavo-saenz-nuevo-apagon-noa_0_bYX9XwQY4E.html",
+"titulo": "\"Háganse cargo\", la indignación y el reclamo de Gustavo Sáenz tras un nuevo apagón en el NOA",
+"bajada": "",
+"fecha": "2026-12-24T03:46:45+00:00",
+"seccion": "politica",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"clarin/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-24T03:52:20+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
+"tema": "politica",
+"motivo": "seccion:politica",
+"home_mejor_pos": 37
+},
+"fec37e9b98aa": {
+"id": "fec37e9b98aa",
+"diario": "pagina12",
+"url": "https://www.pagina12.com.ar/2026/12/23/un-critico-mensaje-de-la-iglesia-contra-el-gobierno-2/",
+"titulo": "Un crítico mensaje de la Iglesia contra el gobierno",
+"bajada": "",
+"fecha": "2026-12-24T03:44:12+00:00",
+"seccion": "",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"pagina12/sitemap:sitemap"
+],
+"titulo_de": "sitemap",
+"visto_primero": "2026-12-24T03:52:20+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
+"tema": "otros",
+"motivo": "sin_coincidencias",
+"home_mejor_pos": 40
+},
+"e516be64d12a": {
+"id": "e516be64d12a",
+"diario": "infobae",
+"url": "https://www.infobae.com/deportes/2026/12/24/dolor-en-el-automovilismo-murio-a-los-27-anos-ricardo-degoumois-expiloto-de-tc-pista-y-tc-mouras/",
+"titulo": "Dolor en el automovilismo: murió a los 27 años Ricardo Degoumois, expiloto de TC Pista y TC Mouras",
+"bajada": "El santafesino, que también se desempeñaba como abogado, fue hallado sin vida en su vivienda de Reconquista y había llegado a correr en el Turismo Carretera como invitado",
+"fecha": "2026-12-24T03:40:50+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-24T03:52:20+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
+},
 "28966c1638ff": {
 "id": "28966c1638ff",
 "diario": "perfil",
@@ -10,15 +88,16 @@
 "palabras_clave": [],
 "edicion_impresa": false,
 "fuentes": [
-"perfil/rss:ultimo"
+"perfil/rss:ultimo",
+"perfil/sitemap:sitemap"
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "politica",
 "motivo": "seccion:politica",
 "home_mejor_pos": 10,
-"home_top10_corridas": 1
+"home_top10_corridas": 2
 },
 "8249ebead9f1": {
 "id": "8249ebead9f1",
@@ -36,7 +115,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:deportes"
 },
@@ -57,7 +136,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -78,7 +157,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 49
@@ -100,7 +179,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "internacionales",
 "motivo": "palabras:1",
 "home_mejor_pos": 31
@@ -120,7 +199,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -139,10 +218,29 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 52
+},
+"1f69953eccf0": {
+"id": "1f69953eccf0",
+"diario": "infobae",
+"url": "https://www.infobae.com/deportes/2026/12/24/la-historia-detras-de-la-primera-prueba-de-franco-colapinto-en-un-auto-de-turismo-carretera/",
+"titulo": "La historia detrás de la primera prueba de Franco Colapinto en un auto de Turismo Carretera",
+"bajada": "El piloto de Alpine en la F1 giró con un Ford Mustang de su amigo Gabriel Gandulia en San Nicolás. Dio unas 20 vueltas, llevó a su padre y en los boxes revisó datos con los ingenieros",
+"fecha": "2026-12-24T03:22:05+00:00",
+"seccion": "deportes",
+"palabras_clave": [],
+"edicion_impresa": false,
+"fuentes": [
+"infobae/rss:deportes"
+],
+"titulo_de": "rss",
+"visto_primero": "2026-12-24T03:52:20+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
+"tema": "otros",
+"motivo": "seccion:deportes"
 },
 "66376285cea6": {
 "id": "66376285cea6",
@@ -162,7 +260,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 143
@@ -185,7 +283,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "futbol",
 "motivo": "seccion:deportes+palabras:futbol"
 },
@@ -206,7 +304,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -227,7 +325,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -248,7 +346,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas"
 },
@@ -269,7 +367,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 78
@@ -291,7 +389,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 16
@@ -314,7 +412,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 33
@@ -337,7 +435,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -358,7 +456,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 75
@@ -380,7 +478,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 79
@@ -402,7 +500,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:41:52+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 80
@@ -424,7 +522,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -445,7 +543,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -467,7 +565,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion"
 },
@@ -489,7 +587,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 76
@@ -512,7 +610,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -531,7 +629,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -551,7 +649,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "ciudad",
 "motivo": "palabras:amba,caba,ciudad de buenos aires",
 "home_mejor_pos": 80
@@ -574,7 +672,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opinion",
 "home_mejor_pos": 77
@@ -598,7 +696,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "ciudad",
 "motivo": "palabras:ciudad de buenos aires"
 },
@@ -620,7 +718,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -642,7 +740,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -664,7 +762,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:cultura"
 },
@@ -687,7 +785,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -706,7 +804,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 53
@@ -730,7 +828,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "politica",
 "motivo": "palabras:1",
 "home_mejor_pos": 34
@@ -750,7 +848,7 @@
 ],
 "titulo_de": "sitemap",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas-mercados",
 "home_mejor_pos": 54
@@ -773,7 +871,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -795,7 +893,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:autos"
 },
@@ -817,7 +915,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias",
 "home_mejor_pos": 141
@@ -841,7 +939,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -860,7 +958,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "sin_coincidencias"
 },
@@ -883,7 +981,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:economia",
 "home_mejor_pos": 16
@@ -906,7 +1004,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:negocios",
 "home_mejor_pos": 19
@@ -929,7 +1027,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "otros",
 "motivo": "seccion:opiniones",
 "home_mejor_pos": 24
@@ -953,7 +1051,7 @@
 ],
 "titulo_de": "rss",
 "visto_primero": "2026-12-24T03:11:19+00:00",
-"visto_ultimo": "2026-12-24T03:41:52+00:00",
+"visto_ultimo": "2026-12-24T03:52:20+00:00",
 "tema": "economia",
 "motivo": "seccion:finanzas",
 "home_mejor_pos": 17
