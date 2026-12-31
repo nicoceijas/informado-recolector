@@ -1,5 +1,5 @@
 {
- "inicio": "2026-12-31T22:52:52+00:00",
+ "inicio": "2026-12-31T23:03:25+00:00",
  "fuentes": {
   "clarin/home": {
    "enlaces": 115
@@ -54,17 +54,17 @@
    "viejas": 0
   },
   "clarin/sitemap:sitemap": {
-   "leidas": 710,
+   "leidas": 707,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 313,
    "viejas": 0
   },
   "lanacion/home": {
-   "enlaces": 149
+   "enlaces": 147
   },
   "lanacion/rss:ultimo": {
-   "leidas": 80,
+   "leidas": 79,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 16,
@@ -99,7 +99,7 @@
    "viejas": 0
   },
   "lanacion/rss:deportes": {
-   "leidas": 73,
+   "leidas": 72,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 0,
@@ -148,7 +148,7 @@
   },
   "infobae/rss:mundo": {
    "leidas": 100,
-   "nuevas": 3,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 66,
    "viejas": 0
@@ -217,8 +217,8 @@
   },
   "perfil/rss:ultimo": {
    "leidas": 50,
-   "nuevas": 1,
-   "actualizadas": 0,
+   "nuevas": 0,
+   "actualizadas": 1,
    "excluidas": 22,
    "viejas": 0
   },
@@ -232,7 +232,7 @@
   "perfil/sitemap:sitemap": {
    "leidas": 481,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 226,
    "viejas": 0
   },
@@ -254,10 +254,10 @@
    "viejas": 2
   },
   "cronista/sitemap:sitemap": {
-   "leidas": 143,
+   "leidas": 144,
    "nuevas": 0,
    "actualizadas": 0,
-   "excluidas": 75,
+   "excluidas": 76,
    "viejas": 0
   },
   "ole/home": {
@@ -278,7 +278,7 @@
    "viejas": 0
   },
   "ole/sitemap:sitemap": {
-   "leidas": 218,
+   "leidas": 217,
    "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 16,
@@ -289,7 +289,7 @@
   },
   "popular/rss:ultimo": {
    "leidas": 47,
-   "nuevas": 1,
+   "nuevas": 0,
    "actualizadas": 0,
    "excluidas": 9,
    "viejas": 0
@@ -304,7 +304,7 @@
   "popular/sitemap:sitemap": {
    "leidas": 119,
    "nuevas": 0,
-   "actualizadas": 1,
+   "actualizadas": 0,
    "excluidas": 23,
    "viejas": 1
   }
@@ -334,5 +334,5 @@
  },
  "reclasificadas": 0,
  "descartadas": 0,
- "fin": "2026-12-31T22:53:53+00:00"
+ "fin": "2026-12-31T23:04:20+00:00"
 }
